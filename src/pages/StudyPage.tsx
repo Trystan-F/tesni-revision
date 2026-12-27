@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { scanById, scans } from "../data/scans";
 import type { StatsMap } from "../data/types";
 import { AnswerPanel, type AttemptOutcome } from "../components/AnswerPanel";
+import type { MagnifyAnswer } from "../components/MagnifyOverlay";
 import { ScanViewer } from "../components/ScanViewer";
 import { navigate } from "../lib/router";
 import {
@@ -29,6 +30,7 @@ export function StudyPage({ scanId, stats, onStats }: Props) {
     firstUnrevealedIndex(labelIds, scan ? restoreRevealedSet(scan.id, labelIds) : new Set()),
   );
   const [awaitingNext, setAwaitingNext] = useState(false);
+  const [outcome, setOutcome] = useState<AttemptOutcome | null>(null);
 
   const label = scan?.labels[index];
   const nextScan = useMemo(() => {
@@ -56,16 +58,17 @@ export function StudyPage({ scanId, stats, onStats }: Props) {
     if (at < 0 || revealed.has(id)) return;
     setIndex(at);
     setAwaitingNext(false);
+    setOutcome(null);
   }
 
   function miss() {
     onStats(recordAttempt(stats, activeScan.id, activeLabel.id, false));
   }
 
-  function resolve(outcome: AttemptOutcome) {
-    if (outcome === "override") {
+  function resolve(nextOutcome: AttemptOutcome) {
+    if (nextOutcome === "override") {
       onStats(creditOverride(stats, activeScan.id, activeLabel.id));
-    } else if (outcome === "correct" || outcome === "close") {
+    } else if (nextOutcome === "correct" || nextOutcome === "close") {
       onStats(recordAttempt(stats, activeScan.id, activeLabel.id, true));
     }
     setRevealed((prev) => {
@@ -74,6 +77,7 @@ export function StudyPage({ scanId, stats, onStats }: Props) {
       return next;
     });
     setAwaitingNext(true);
+    setOutcome(nextOutcome);
   }
 
   function resetScan() {
@@ -81,6 +85,7 @@ export function StudyPage({ scanId, stats, onStats }: Props) {
     setRevealed(new Set());
     setIndex(0);
     setAwaitingNext(false);
+    setOutcome(null);
   }
 
   function advance() {
@@ -94,10 +99,21 @@ export function StudyPage({ scanId, stats, onStats }: Props) {
     if (next >= 0) {
       setIndex(next);
       setAwaitingNext(false);
+      setOutcome(null);
     }
   }
 
   const done = revealed.size >= activeScan.labels.length;
+  const magnifyAnswer: MagnifyAnswer | null = done
+    ? null
+    : {
+        label: activeLabel,
+        resolved: outcome,
+        onResolved: resolve,
+        onMiss: miss,
+        onNext: awaitingNext ? advance : undefined,
+        nextLabel: "Next label",
+      };
 
   return (
     <main className="study-page">
@@ -123,6 +139,7 @@ export function StudyPage({ scanId, stats, onStats }: Props) {
         activeId={done ? null : activeLabel.id}
         revealedIds={revealed}
         onSelect={selectLabel}
+        answer={magnifyAnswer}
       />
 
       <div className="study-dock">
@@ -145,8 +162,9 @@ export function StudyPage({ scanId, stats, onStats }: Props) {
           </div>
         ) : (
           <AnswerPanel
-            key={activeLabel.id}
+            key={`${activeLabel.id}-${outcome ?? "open"}`}
             label={activeLabel}
+            resolved={outcome}
             onResolved={resolve}
             onMiss={miss}
             onNext={awaitingNext ? advance : undefined}
@@ -156,13 +174,21 @@ export function StudyPage({ scanId, stats, onStats }: Props) {
         <div className="study-tools">
           <button
             type="button"
-            onClick={() => setIndex((value) => (value - 1 + activeScan.labels.length) % activeScan.labels.length)}
+            onClick={() => {
+              setIndex((value) => (value - 1 + activeScan.labels.length) % activeScan.labels.length);
+              setAwaitingNext(false);
+              setOutcome(null);
+            }}
           >
             Previous
           </button>
           <button
             type="button"
-            onClick={() => setIndex((value) => (value + 1) % activeScan.labels.length)}
+            onClick={() => {
+              setIndex((value) => (value + 1) % activeScan.labels.length);
+              setAwaitingNext(false);
+              setOutcome(null);
+            }}
           >
             Skip ahead
           </button>

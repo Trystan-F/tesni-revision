@@ -11,16 +11,38 @@ interface Props {
   onMiss?: () => void;
   onNext?: () => void;
   nextLabel?: string;
+  compact?: boolean;
+  resolved?: AttemptOutcome | null;
 }
 
-export function AnswerPanel({ label, onResolved, onMiss, onNext, nextLabel = "Next" }: Props) {
+function initialResult(resolved: AttemptOutcome | null | undefined): MatchResult | null {
+  if (resolved === "correct") return { kind: "exact", exactTerm: "" };
+  if (resolved === "close") return { kind: "close", exactTerm: "" };
+  if (resolved === "revealed" || resolved === "override") {
+    return { kind: "wrong", exactTerm: "" };
+  }
+  return null;
+}
+
+export function AnswerPanel({
+  label,
+  onResolved,
+  onMiss,
+  onNext,
+  nextLabel = "Next",
+  compact = false,
+  resolved = null,
+}: Props) {
   const [value, setValue] = useState("");
   const [hintLevel, setHintLevel] = useState(0);
-  const [result, setResult] = useState<MatchResult | null>(null);
-  const [revealed, setRevealed] = useState(false);
-  const [settled, setSettled] = useState(false);
-  const [credited, setCredited] = useState(false);
-  const missed = useRef(false);
+  const [result, setResult] = useState<MatchResult | null>(() => {
+    const seeded = initialResult(resolved);
+    return seeded ? { ...seeded, exactTerm: label.answer } : null;
+  });
+  const [revealed, setRevealed] = useState(resolved === "revealed" || resolved === "override");
+  const [settled, setSettled] = useState(Boolean(resolved));
+  const [credited, setCredited] = useState(resolved === "override");
+  const missed = useRef(Boolean(resolved));
 
   function submit() {
     if (settled) return;
@@ -58,22 +80,26 @@ export function AnswerPanel({ label, onResolved, onMiss, onNext, nextLabel = "Ne
 
   const showAnswer = revealed || credited || result?.kind === "exact" || result?.kind === "close";
 
+  const inputId = compact ? "magnify-answer" : "answer";
+
   return (
     <form
-      className="answer-panel"
+      className={compact ? "answer-panel answer-panel-compact" : "answer-panel"}
       onSubmit={(event) => {
         event.preventDefault();
         submit();
       }}
     >
-      <label className="answer-label" htmlFor="answer">
-        Name the highlighted structure
-      </label>
+      {!compact && (
+        <label className="answer-label" htmlFor={inputId}>
+          Name the highlighted structure
+        </label>
+      )}
       <div className="answer-row">
         <input
-          id="answer"
-          value={value}
-          autoFocus
+          id={inputId}
+          value={settled ? label.answer : value}
+          autoFocus={!compact}
           onChange={(event) => setValue(event.target.value)}
           autoComplete="off"
           autoCapitalize="off"
@@ -81,6 +107,7 @@ export function AnswerPanel({ label, onResolved, onMiss, onNext, nextLabel = "Ne
           enterKeyHint="done"
           placeholder="Type the anatomical term"
           disabled={settled}
+          aria-label="Name the highlighted structure"
         />
         <button type="submit" className="primary" disabled={settled || !value.trim()}>
           Check

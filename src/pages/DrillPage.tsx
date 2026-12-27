@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { scansInSection } from "../data/scans";
 import { SECTIONS, type StatsMap } from "../data/types";
 import { AnswerPanel, type AttemptOutcome } from "../components/AnswerPanel";
+import type { MagnifyAnswer } from "../components/MagnifyOverlay";
 import { ScanViewer } from "../components/ScanViewer";
 import { pickDrillTarget } from "../lib/drill";
 import { navigate } from "../lib/router";
@@ -20,6 +21,7 @@ export function DrillPage({ section, stats, onStats, onSection }: Props) {
   const [showContext, setShowContext] = useState(false);
   const [sessionCorrect, setSessionCorrect] = useState<Set<string>>(new Set());
   const [settled, setSettled] = useState(false);
+  const [outcome, setOutcome] = useState<AttemptOutcome | null>(null);
   const [round, setRound] = useState(0);
 
   const scan = target?.scan;
@@ -29,6 +31,7 @@ export function DrillPage({ section, stats, onStats, onSection }: Props) {
     const next = pickDrillTarget(pool, nextStats);
     setTarget(next);
     setSettled(false);
+    setOutcome(null);
     setRound((value) => value + 1);
   }
 
@@ -37,20 +40,21 @@ export function DrillPage({ section, stats, onStats, onSection }: Props) {
     onStats(recordAttempt(stats, scan.id, label.id, false));
   }
 
-  function resolve(outcome: AttemptOutcome) {
+  function resolve(nextOutcome: AttemptOutcome) {
     if (!scan || !label) return;
     let updated = stats;
-    if (outcome === "override") {
+    if (nextOutcome === "override") {
       updated = creditOverride(stats, scan.id, label.id);
       onStats(updated);
-    } else if (outcome === "correct" || outcome === "close") {
+    } else if (nextOutcome === "correct" || nextOutcome === "close") {
       updated = recordAttempt(stats, scan.id, label.id, true);
       onStats(updated);
     }
-    if (outcome !== "revealed") {
+    if (nextOutcome !== "revealed") {
       setSessionCorrect((prev) => new Set(prev).add(`${scan.id}:${label.id}`));
     }
     setSettled(true);
+    setOutcome(nextOutcome);
   }
 
   const revealed = new Set<string>();
@@ -107,16 +111,24 @@ export function DrillPage({ section, stats, onStats, onSection }: Props) {
             {scan.title} · {scan.modality} · {scan.view}
           </div>
           <ScanViewer
-            key={scan.id}
             scan={scan}
             activeId={settled ? null : label.id}
             revealedIds={revealed}
             onSelect={() => undefined}
+            answer={{
+              label,
+              resolved: outcome,
+              onResolved: resolve,
+              onMiss: miss,
+              onNext: settled ? () => nextQuestion() : undefined,
+              nextLabel: "Next question",
+            } satisfies MagnifyAnswer}
           />
           <div className="study-dock">
             <AnswerPanel
-              key={`${scan.id}-${label.id}-${round}`}
+              key={`${scan.id}-${label.id}-${round}-${outcome ?? "open"}`}
               label={label}
+              resolved={outcome}
               onResolved={resolve}
               onMiss={miss}
               onNext={settled ? () => nextQuestion() : undefined}
