@@ -1,4 +1,4 @@
-import { useRef, useState, type PointerEvent, type WheelEvent } from "react";
+import { useEffect, useRef, useState, type PointerEvent } from "react";
 
 export interface ScanTransform {
   scale: number;
@@ -69,11 +69,17 @@ export function useScanViewport(onSelect: (labelId: string) => void) {
     commit({ scale: 1, x: 0, y: 0 });
   }
 
-  function onWheel(event: WheelEvent<HTMLDivElement>) {
-    event.preventDefault();
-    const factor = event.deltaY < 0 ? 1.12 : 0.89;
-    zoomAt(event.clientX, event.clientY, transformRef.current.scale * factor);
-  }
+  useEffect(() => {
+    const frame = frameRef.current;
+    if (!frame) return;
+    const onWheel = (event: WheelEvent) => {
+      event.preventDefault();
+      const factor = event.deltaY < 0 ? 1.12 : 0.89;
+      zoomAt(event.clientX, event.clientY, transformRef.current.scale * factor);
+    };
+    frame.addEventListener("wheel", onWheel, { passive: false });
+    return () => frame.removeEventListener("wheel", onWheel);
+  }, []);
 
   function onPointerDown(event: PointerEvent<HTMLDivElement>) {
     (event.currentTarget as HTMLDivElement).setPointerCapture(event.pointerId);
@@ -141,7 +147,6 @@ export function useScanViewport(onSelect: (labelId: string) => void) {
     reset,
     zoomBy,
     frameProps: {
-      onWheel,
       onPointerDown,
       onPointerMove,
       onPointerUp,
