@@ -4,7 +4,14 @@ import type { StatsMap } from "../data/types";
 import { AnswerPanel, type AttemptOutcome } from "../components/AnswerPanel";
 import { ScanViewer } from "../components/ScanViewer";
 import { navigate } from "../lib/router";
-import { creditOverride, recordAttempt } from "../lib/storage";
+import {
+  clearRevealedIds,
+  creditOverride,
+  firstUnrevealedIndex,
+  recordAttempt,
+  restoreRevealedSet,
+  saveRevealedIds,
+} from "../lib/storage";
 
 interface Props {
   scanId: string;
@@ -14,8 +21,13 @@ interface Props {
 
 export function StudyPage({ scanId, stats, onStats }: Props) {
   const scan = scanById(scanId);
-  const [index, setIndex] = useState(0);
-  const [revealed, setRevealed] = useState<Set<string>>(new Set());
+  const labelIds = scan?.labels.map((item) => item.id) ?? [];
+  const [revealed, setRevealed] = useState<Set<string>>(() =>
+    scan ? restoreRevealedSet(scan.id, labelIds) : new Set(),
+  );
+  const [index, setIndex] = useState(() =>
+    firstUnrevealedIndex(labelIds, scan ? restoreRevealedSet(scan.id, labelIds) : new Set()),
+  );
   const [awaitingNext, setAwaitingNext] = useState(false);
 
   const label = scan?.labels[index];
@@ -56,8 +68,19 @@ export function StudyPage({ scanId, stats, onStats }: Props) {
     } else if (outcome === "correct" || outcome === "close") {
       onStats(recordAttempt(stats, activeScan.id, activeLabel.id, true));
     }
-    setRevealed((prev) => new Set(prev).add(activeLabel.id));
+    setRevealed((prev) => {
+      const next = new Set(prev).add(activeLabel.id);
+      saveRevealedIds(activeScan.id, next);
+      return next;
+    });
     setAwaitingNext(true);
+  }
+
+  function resetScan() {
+    clearRevealedIds(activeScan.id);
+    setRevealed(new Set());
+    setIndex(0);
+    setAwaitingNext(false);
   }
 
   function advance() {
@@ -109,11 +132,7 @@ export function StudyPage({ scanId, stats, onStats }: Props) {
             <div className="answer-actions">
               <button
                 type="button"
-                onClick={() => {
-                  setRevealed(new Set());
-                  setIndex(0);
-                  setAwaitingNext(false);
-                }}
+                onClick={resetScan}
               >
                 Reset scan
               </button>
@@ -149,11 +168,7 @@ export function StudyPage({ scanId, stats, onStats }: Props) {
           </button>
           <button
             type="button"
-            onClick={() => {
-              setRevealed(new Set());
-              setIndex(0);
-              setAwaitingNext(false);
-            }}
+            onClick={resetScan}
           >
             Reset scan
           </button>
