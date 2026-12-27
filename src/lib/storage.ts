@@ -1,24 +1,76 @@
 import type { LabelStat, StatsMap } from "../data/types";
 
-const KEY = "hct358-imaging-v1";
+const STATS_KEY = "hct358-imaging-v1";
+const PROGRESS_KEY = "hct358-imaging-progress-v1";
+
+type ProgressMap = Record<string, string[]>;
+
+function readJson<T>(key: string, fallback: T): T {
+  try {
+    const raw = localStorage.getItem(key);
+    if (!raw) return fallback;
+    const parsed = JSON.parse(raw) as T;
+    return parsed && typeof parsed === "object" ? parsed : fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+function writeJson(key: string, value: unknown): void {
+  try {
+    localStorage.setItem(key, JSON.stringify(value));
+  } catch {
+    // Quota or private-mode failures should not crash the study UI.
+  }
+}
 
 export function statKey(scanId: string, labelId: string): string {
   return `${scanId}:${labelId}`;
 }
 
 export function loadStats(): StatsMap {
-  try {
-    const raw = localStorage.getItem(KEY);
-    if (!raw) return {};
-    const parsed = JSON.parse(raw) as StatsMap;
-    return parsed && typeof parsed === "object" ? parsed : {};
-  } catch {
-    return {};
-  }
+  const parsed = readJson<StatsMap>(STATS_KEY, {});
+  return parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : {};
 }
 
 export function saveStats(stats: StatsMap): void {
-  localStorage.setItem(KEY, JSON.stringify(stats));
+  writeJson(STATS_KEY, stats);
+}
+
+function loadProgress(): ProgressMap {
+  const parsed = readJson<ProgressMap>(PROGRESS_KEY, {});
+  return parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : {};
+}
+
+function saveProgress(progress: ProgressMap): void {
+  writeJson(PROGRESS_KEY, progress);
+}
+
+export function loadRevealedIds(scanId: string): string[] {
+  const ids = loadProgress()[scanId];
+  return Array.isArray(ids) ? ids.filter((id) => typeof id === "string") : [];
+}
+
+export function saveRevealedIds(scanId: string, ids: Iterable<string>): void {
+  const progress = loadProgress();
+  progress[scanId] = [...new Set(ids)];
+  saveProgress(progress);
+}
+
+export function clearRevealedIds(scanId: string): void {
+  const progress = loadProgress();
+  delete progress[scanId];
+  saveProgress(progress);
+}
+
+export function restoreRevealedSet(scanId: string, labelIds: string[]): Set<string> {
+  const allowed = new Set(labelIds);
+  return new Set(loadRevealedIds(scanId).filter((id) => allowed.has(id)));
+}
+
+export function firstUnrevealedIndex(labelIds: string[], revealed: Set<string>): number {
+  const at = labelIds.findIndex((id) => !revealed.has(id));
+  return at >= 0 ? at : 0;
 }
 
 export function emptyStat(): LabelStat {
