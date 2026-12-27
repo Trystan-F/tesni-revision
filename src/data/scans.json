@@ -1,0 +1,4018 @@
+[
+  {
+    "id": "foot-ap",
+    "section": "lower-limb",
+    "modality": "X-ray",
+    "view": "AP / frontal",
+    "title": "Foot AP",
+    "imagePath": "/scans/image2.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "distal-phalanges",
+        "answer": "Distal phalanges",
+        "aliases": [
+          "distal phalanx"
+        ],
+        "boxes": [
+          {
+            "x": 46.25,
+            "y": 1.33,
+            "width": 10.5,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "ip-joint",
+        "answer": "Interphalangeal joint",
+        "aliases": [
+          "interphalageal joint",
+          "IP joint",
+          "interphalangeal joints"
+        ],
+        "boxes": [
+          {
+            "x": 84.38,
+            "y": 6.67,
+            "width": 14.0,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "intermediate-phalanges",
+        "answer": "Intermediate phalanges",
+        "aliases": [
+          "intermediate phalanges A-D",
+          "intermediate phalanges A to D",
+          "middle phalanges"
+        ],
+        "boxes": [
+          {
+            "x": 41.5,
+            "y": 15.11,
+            "width": 12.62,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "proximal-phalanges",
+        "answer": "Proximal phalanges",
+        "aliases": [
+          "proximal phalanges 1-5",
+          "proximal phalanges 1 to 5"
+        ],
+        "boxes": [
+          {
+            "x": 83.12,
+            "y": 16.89,
+            "width": 12.25,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "head-5th-metatarsal",
+        "answer": "Head of 5th metatarsal",
+        "aliases": [
+          "head of fifth metatarsal",
+          "5th metatarsal head",
+          "fifth metatarsal head"
+        ],
+        "boxes": [
+          {
+            "x": 42.88,
+            "y": 30.89,
+            "width": 10.5,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "mtp-joint",
+        "answer": "Metatarsophalangeal joint",
+        "aliases": [
+          "MTP joint",
+          "metatarsophalangeal joints"
+        ],
+        "boxes": [
+          {
+            "x": 83.12,
+            "y": 26.44,
+            "width": 15.0,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "shaft-fifth-metatarsal",
+        "answer": "Shaft of fifth metatarsal",
+        "aliases": [
+          "shaft of 5th metatarsal",
+          "5th metatarsal shaft",
+          "fifth metatarsal shaft"
+        ],
+        "boxes": [
+          {
+            "x": 41.38,
+            "y": 41.11,
+            "width": 12.38,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "metatarsals",
+        "answer": "Metatarsals",
+        "aliases": [
+          "metatarsals I-V",
+          "metatarsals 1-5",
+          "metatarsals I to V"
+        ],
+        "boxes": [
+          {
+            "x": 83.75,
+            "y": 35.78,
+            "width": 13.5,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "base-5th-metatarsal",
+        "answer": "Base of 5th metatarsal",
+        "aliases": [
+          "base of fifth metatarsal",
+          "5th metatarsal base"
+        ],
+        "boxes": [
+          {
+            "x": 40.5,
+            "y": 53.56,
+            "width": 13.75,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "cuneiforms",
+        "answer": "Cuneiforms",
+        "aliases": [
+          "cuneiform",
+          "medial cuneiform",
+          "intermediate cuneiform",
+          "lateral cuneiform",
+          "cuneiforms medial intermediate lateral",
+          "medial intermediate and lateral cuneiforms"
+        ],
+        "boxes": [
+          {
+            "x": 84.38,
+            "y": 43.56,
+            "width": 12.75,
+            "height": 14.89
+          }
+        ]
+      },
+      {
+        "id": "navicular",
+        "answer": "Navicular",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 83.75,
+            "y": 60.22,
+            "width": 9.0,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "cuboid",
+        "answer": "Cuboid",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 47.0,
+            "y": 67.56,
+            "width": 6.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "talus",
+        "answer": "Talus",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 83.25,
+            "y": 70.89,
+            "width": 5.0,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "lateral-malleolus",
+        "answer": "Lateral malleolus",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 45.0,
+            "y": 79.78,
+            "width": 8.62,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "medial-malleolus",
+        "answer": "Medial malleolus",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 83.88,
+            "y": 81.78,
+            "width": 8.62,
+            "height": 6.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "foot-lateral",
+    "section": "lower-limb",
+    "modality": "X-ray",
+    "view": "Lateral",
+    "title": "Foot lateral",
+    "imagePath": "/scans/image3.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "talocrural-joint",
+        "answer": "Talocrural joint",
+        "aliases": [
+          "ankle joint",
+          "talocrural"
+        ],
+        "boxes": [
+          {
+            "x": 54.87,
+            "y": 14.22,
+            "width": 10.0,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "tibia",
+        "answer": "Tibia",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 35.75,
+            "y": 19.33,
+            "width": 4.12,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "tarsals",
+        "answer": "Tarsals",
+        "aliases": [
+          "tarsal bones",
+          "tarsus"
+        ],
+        "boxes": [
+          {
+            "x": 66.38,
+            "y": 24.67,
+            "width": 6.75,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "fibula",
+        "answer": "Fibula",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 35.5,
+            "y": 39.33,
+            "width": 5.75,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "metatarsals",
+        "answer": "Metatarsals",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 76.62,
+            "y": 33.78,
+            "width": 11.0,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "phalanges",
+        "answer": "Phalanges",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 86.38,
+            "y": 42.0,
+            "width": 9.5,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "calcaneum",
+        "answer": "Calcaneum",
+        "aliases": [
+          "calcaneus",
+          "heel bone"
+        ],
+        "boxes": [
+          {
+            "x": 35.5,
+            "y": 73.11,
+            "width": 10.12,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "sinus-tarsi",
+        "answer": "Sinus tarsi",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 51.75,
+            "y": 78.67,
+            "width": 9.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "navicular",
+        "answer": "Navicular",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 65.5,
+            "y": 74.89,
+            "width": 9.0,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "sesamoid-bones",
+        "answer": "Sesamoid bones",
+        "aliases": [
+          "sesamoids",
+          "sesamoid"
+        ],
+        "boxes": [
+          {
+            "x": 80.62,
+            "y": 76.89,
+            "width": 8.5,
+            "height": 6.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ankle-lateral",
+    "section": "lower-limb",
+    "modality": "X-ray",
+    "view": "Lateral",
+    "title": "Ankle lateral",
+    "imagePath": "/scans/image4.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "tibia",
+        "answer": "Tibia",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 87.88,
+            "y": 13.11,
+            "width": 4.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "fibula",
+        "answer": "Fibula",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 39.12,
+            "y": 20.67,
+            "width": 5.62,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "achilles-tendon",
+        "answer": "Achilles tendon",
+        "aliases": [
+          "achilles",
+          "calcaneal tendon",
+          "tendo achilles"
+        ],
+        "boxes": [
+          {
+            "x": 38.12,
+            "y": 41.11,
+            "width": 7.5,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "talocrural-joint",
+        "answer": "Talocrural joint",
+        "aliases": [
+          "ankle joint"
+        ],
+        "boxes": [
+          {
+            "x": 87.38,
+            "y": 44.67,
+            "width": 9.62,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "talus",
+        "answer": "Talus",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 87.12,
+            "y": 53.78,
+            "width": 5.0,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "calcaneus",
+        "answer": "Calcaneus",
+        "aliases": [
+          "calcaneum",
+          "heel bone"
+        ],
+        "boxes": [
+          {
+            "x": 36.38,
+            "y": 64.67,
+            "width": 9.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "navicular",
+        "answer": "Navicular",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 87.25,
+            "y": 72.0,
+            "width": 9.0,
+            "height": 2.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ankle-ap",
+    "section": "lower-limb",
+    "modality": "X-ray",
+    "view": "AP / frontal",
+    "title": "Ankle AP",
+    "imagePath": "/scans/image5.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "fibula-shaft",
+        "answer": "Fibula shaft",
+        "aliases": [
+          "fibula",
+          "shaft of fibula"
+        ],
+        "boxes": [
+          {
+            "x": 82.62,
+            "y": 12.67,
+            "width": 5.75,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "tibia-shaft",
+        "answer": "Tibia shaft",
+        "aliases": [
+          "tibia",
+          "shaft of tibia"
+        ],
+        "boxes": [
+          {
+            "x": 43.0,
+            "y": 22.67,
+            "width": 5.25,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "talocrural-joint",
+        "answer": "Talocrural joint",
+        "aliases": [
+          "ankle joint"
+        ],
+        "boxes": [
+          {
+            "x": 40.12,
+            "y": 45.33,
+            "width": 9.88,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "inferior-tibiofibular-joint",
+        "answer": "Inferior tibiofibular joint",
+        "aliases": [
+          "distal tibiofibular joint",
+          "inferior tibiofibular",
+          "syndesmosis"
+        ],
+        "boxes": [
+          {
+            "x": 82.88,
+            "y": 43.11,
+            "width": 11.0,
+            "height": 10.89
+          }
+        ]
+      },
+      {
+        "id": "medial-malleolus",
+        "answer": "Medial malleolus",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 40.25,
+            "y": 66.0,
+            "width": 8.62,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "lateral-malleolus",
+        "answer": "Lateral malleolus",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 83.75,
+            "y": 63.33,
+            "width": 8.62,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "trochlea-surface-of-talus",
+        "answer": "Trochlea surface of talus",
+        "aliases": [
+          "trochlear surface of talus",
+          "trochlea of talus",
+          "talar dome",
+          "trochlea surface"
+        ],
+        "boxes": [
+          {
+            "x": 83.62,
+            "y": 79.11,
+            "width": 14.75,
+            "height": 6.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "knee-ap",
+    "section": "lower-limb",
+    "modality": "X-ray",
+    "view": "AP / frontal",
+    "title": "Knee AP",
+    "imagePath": "/scans/image6.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "femur",
+        "answer": "Femur",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 87.12,
+            "y": 7.56,
+            "width": 5.88,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "medial-femoral-epicondyle",
+        "answer": "Medial femoral epicondyle",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 34.38,
+            "y": 21.56,
+            "width": 14.25,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "lateral-epicondyle",
+        "answer": "Lateral epicondyle",
+        "aliases": [
+          "lateral femoral epicondyle"
+        ],
+        "boxes": [
+          {
+            "x": 87.12,
+            "y": 18.44,
+            "width": 9.38,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "medial-femoral-condyle",
+        "answer": "Medial femoral condyle",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 34.5,
+            "y": 33.11,
+            "width": 13.88,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "patella",
+        "answer": "Patella",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 87.5,
+            "y": 41.33,
+            "width": 6.62,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "intercondylar-tubercle",
+        "answer": "Intercondylar tubercle",
+        "aliases": [
+          "intercondylar eminence",
+          "tibial spine"
+        ],
+        "boxes": [
+          {
+            "x": 35.88,
+            "y": 45.11,
+            "width": 12.88,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "lateral-condyle",
+        "answer": "Lateral condyle",
+        "aliases": [
+          "lateral femoral condyle"
+        ],
+        "boxes": [
+          {
+            "x": 87.5,
+            "y": 49.78,
+            "width": 7.38,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "medial-tibial-condyle",
+        "answer": "Medial tibial condyle",
+        "aliases": [
+          "medial tibial plateau"
+        ],
+        "boxes": [
+          {
+            "x": 37.62,
+            "y": 58.0,
+            "width": 11.12,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "lateral-tibial-condyle",
+        "answer": "Lateral tibial condyle",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 87.88,
+            "y": 60.0,
+            "width": 11.5,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "head-of-fibula",
+        "answer": "Head of fibula",
+        "aliases": [
+          "fibular head",
+          "fibula head"
+        ],
+        "boxes": [
+          {
+            "x": 87.88,
+            "y": 69.56,
+            "width": 7.0,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "neck-of-fibula",
+        "answer": "Neck of fibula",
+        "aliases": [
+          "fibular neck"
+        ],
+        "boxes": [
+          {
+            "x": 35.75,
+            "y": 73.56,
+            "width": 12.75,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "tibial-shaft",
+        "answer": "Tibial shaft",
+        "aliases": [
+          "tibia shaft",
+          "shaft of tibia"
+        ],
+        "boxes": [
+          {
+            "x": 38.38,
+            "y": 84.67,
+            "width": 9.88,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "fibula-shaft",
+        "answer": "Fibula shaft",
+        "aliases": [
+          "shaft of fibula"
+        ],
+        "boxes": [
+          {
+            "x": 87.88,
+            "y": 86.22,
+            "width": 11.0,
+            "height": 2.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "knee-lateral",
+    "section": "lower-limb",
+    "modality": "X-ray",
+    "view": "Lateral",
+    "title": "Knee lateral",
+    "imagePath": "/scans/image7.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "femur",
+        "answer": "Femur",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 85.5,
+            "y": 7.11,
+            "width": 5.75,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "patella-articular-surface",
+        "answer": "Patella articular surface",
+        "aliases": [
+          "articular surface of patella",
+          "patellar articular surface"
+        ],
+        "boxes": [
+          {
+            "x": 85.0,
+            "y": 15.33,
+            "width": 8.75,
+            "height": 10.89
+          }
+        ]
+      },
+      {
+        "id": "adductor-tubercle",
+        "answer": "Adductor tubercle",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 39.12,
+            "y": 21.78,
+            "width": 8.88,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "femoral-condyles",
+        "answer": "Femoral condyles",
+        "aliases": [
+          "femoral condyle"
+        ],
+        "boxes": [
+          {
+            "x": 39.88,
+            "y": 34.67,
+            "width": 8.38,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "patella",
+        "answer": "Patella",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 85.38,
+            "y": 38.0,
+            "width": 6.62,
+            "height": 2.67
+          }
+        ]
+      },
+      {
+        "id": "tibial-plateau",
+        "answer": "Tibial plateau",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 36.62,
+            "y": 48.89,
+            "width": 12.0,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "intercondylar-tubercle",
+        "answer": "Intercondylar tubercle",
+        "aliases": [
+          "intercondylar eminence"
+        ],
+        "boxes": [
+          {
+            "x": 85.38,
+            "y": 47.56,
+            "width": 12.88,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "tibial-condyle",
+        "answer": "Tibial condyle",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 41.25,
+            "y": 58.89,
+            "width": 7.5,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "tibial-tuberosity",
+        "answer": "Tibial tuberosity",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 85.25,
+            "y": 63.11,
+            "width": 9.5,
+            "height": 7.11
+          }
+        ]
+      },
+      {
+        "id": "tibia-shaft",
+        "answer": "Tibia shaft",
+        "aliases": [
+          "tibial shaft"
+        ],
+        "boxes": [
+          {
+            "x": 85.25,
+            "y": 80.89,
+            "width": 9.0,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "fibula",
+        "answer": "Fibula",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 42.62,
+            "y": 84.67,
+            "width": 5.62,
+            "height": 2.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hip-ap",
+    "section": "lower-limb",
+    "modality": "X-ray",
+    "view": "AP / frontal",
+    "title": "Hip and hemi-pelvis AP",
+    "imagePath": "/scans/image8.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "iliac-crest",
+        "answer": "Iliac crest",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 75.75,
+            "y": 1.78,
+            "width": 8.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "sacroiliac-joint",
+        "answer": "Sacroiliac joint",
+        "aliases": [
+          "SI joint",
+          "sacro iliac joint"
+        ],
+        "boxes": [
+          {
+            "x": 74.88,
+            "y": 10.0,
+            "width": 13.88,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "ilium",
+        "answer": "Ilium",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 74.88,
+            "y": 16.22,
+            "width": 4.75,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "pelvic-brim",
+        "answer": "Pelvic brim",
+        "aliases": [
+          "pelvic inlet",
+          "iliopectineal line"
+        ],
+        "boxes": [
+          {
+            "x": 75.12,
+            "y": 27.33,
+            "width": 9.75,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "acetabulum",
+        "answer": "Acetabulum",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 78.75,
+            "y": 34.67,
+            "width": 10.75,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "femoral-head",
+        "answer": "Femoral head",
+        "aliases": [
+          "head of femur"
+        ],
+        "boxes": [
+          {
+            "x": 78.75,
+            "y": 42.0,
+            "width": 12.5,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "femoral-neck",
+        "answer": "Femoral neck",
+        "aliases": [
+          "neck of femur"
+        ],
+        "boxes": [
+          {
+            "x": 78.75,
+            "y": 48.44,
+            "width": 12.25,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "greater-trochanter",
+        "answer": "Greater trochanter",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 78.62,
+            "y": 54.0,
+            "width": 18.12,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "pubic-symphysis",
+        "answer": "Pubic symphysis",
+        "aliases": [
+          "pubic symphisis",
+          "symphysis pubis"
+        ],
+        "boxes": [
+          {
+            "x": 29.75,
+            "y": 58.67,
+            "width": 13.63,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "intertrochanteric-crest",
+        "answer": "Intertrochanteric crest",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 78.75,
+            "y": 63.11,
+            "width": 16.88,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "obturator-foramen",
+        "answer": "Obturator foramen",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 29.75,
+            "y": 67.11,
+            "width": 9.5,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "lesser-trochanter",
+        "answer": "Lesser trochanter",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 78.62,
+            "y": 76.67,
+            "width": 16.5,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "ischial-tuberosity",
+        "answer": "Ischial tuberosity",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 29.75,
+            "y": 80.89,
+            "width": 16.0,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "femoral-shaft",
+        "answer": "Femoral shaft",
+        "aliases": [
+          "shaft of femur"
+        ],
+        "boxes": [
+          {
+            "x": 78.88,
+            "y": 87.56,
+            "width": 7.38,
+            "height": 6.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hip-lateral",
+    "section": "lower-limb",
+    "modality": "X-ray",
+    "view": "Lateral",
+    "title": "Hip lateral",
+    "imagePath": "/scans/image9.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "femoral-head",
+        "answer": "Femoral head",
+        "aliases": [
+          "head of femur"
+        ],
+        "boxes": [
+          {
+            "x": 36.0,
+            "y": 33.11,
+            "width": 12.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "acetabulum",
+        "answer": "Acetabulum",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 79.0,
+            "y": 33.11,
+            "width": 12.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "femoral-neck",
+        "answer": "Femoral neck",
+        "aliases": [
+          "neck of femur"
+        ],
+        "boxes": [
+          {
+            "x": 36.0,
+            "y": 46.44,
+            "width": 7.75,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "lesser-tuberosity",
+        "answer": "Lesser tuberosity",
+        "aliases": [
+          "lesser trochanter",
+          "lesser tuberosity",
+          "lesser tuberosity of femur"
+        ],
+        "boxes": [
+          {
+            "x": 80.88,
+            "y": 45.11,
+            "width": 9.88,
+            "height": 6.89
+          }
+        ],
+        "note": "This scan labels the lesser trochanter as \u201clesser tuberosity\u201d. Both names are accepted; the usual anatomical term is lesser trochanter."
+      },
+      {
+        "id": "greater-trochanter",
+        "answer": "Greater trochanter",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 35.88,
+            "y": 65.78,
+            "width": 10.75,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "femoral-shaft",
+        "answer": "Femoral shaft",
+        "aliases": [
+          "shaft of femur"
+        ],
+        "boxes": [
+          {
+            "x": 81.75,
+            "y": 75.33,
+            "width": 7.88,
+            "height": 6.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shoulder-ap",
+    "section": "upper-limb",
+    "modality": "X-ray",
+    "view": "AP / frontal",
+    "title": "Shoulder AP",
+    "imagePath": "/scans/image10.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "first-rib",
+        "answer": "1st rib",
+        "aliases": [
+          "first rib",
+          "rib 1"
+        ],
+        "boxes": [
+          {
+            "x": 44.38,
+            "y": 6.44,
+            "width": 5.75,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "clavicle",
+        "answer": "Clavicle",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 56.75,
+            "y": 5.78,
+            "width": 7.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "acromioclavicular-joint",
+        "answer": "Acromioclavicular joint",
+        "aliases": [
+          "AC joint",
+          "acromioclavicular"
+        ],
+        "boxes": [
+          {
+            "x": 79.0,
+            "y": 5.56,
+            "width": 17.38,
+            "height": 6.44
+          }
+        ]
+      },
+      {
+        "id": "acromion",
+        "answer": "Acromion",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 86.62,
+            "y": 16.89,
+            "width": 9.12,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "coracoid-process",
+        "answer": "Coracoid process",
+        "aliases": [
+          "coracoid"
+        ],
+        "boxes": [
+          {
+            "x": 86.62,
+            "y": 23.33,
+            "width": 8.5,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "sternoclavicular-joint",
+        "answer": "Sternoclavicular joint",
+        "aliases": [
+          "SC joint",
+          "sternoclavicular"
+        ],
+        "boxes": [
+          {
+            "x": 28.25,
+            "y": 32.0,
+            "width": 11.38,
+            "height": 10.89
+          }
+        ]
+      },
+      {
+        "id": "greater-tuberosity",
+        "answer": "Greater tuberosity",
+        "aliases": [
+          "greater tubercle"
+        ],
+        "boxes": [
+          {
+            "x": 86.62,
+            "y": 34.44,
+            "width": 9.88,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "lesser-tuberosity",
+        "answer": "Lesser tuberosity",
+        "aliases": [
+          "lesser tubercle"
+        ],
+        "boxes": [
+          {
+            "x": 86.75,
+            "y": 44.22,
+            "width": 9.62,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "medial-border-of-scapula",
+        "answer": "Medial border of scapula",
+        "aliases": [
+          "medial scapular border",
+          "vertebral border of scapula"
+        ],
+        "boxes": [
+          {
+            "x": 28.38,
+            "y": 52.22,
+            "width": 11.88,
+            "height": 14.0
+          }
+        ]
+      },
+      {
+        "id": "surgical-neck",
+        "answer": "Surgical neck",
+        "aliases": [
+          "surgical neck of humerus"
+        ],
+        "boxes": [
+          {
+            "x": 86.62,
+            "y": 55.78,
+            "width": 12.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "humerus",
+        "answer": "Humerus",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 86.75,
+            "y": 69.78,
+            "width": 8.12,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "inferior-angle-of-scapula",
+        "answer": "Inferior angle of scapula",
+        "aliases": [
+          "inferior angle"
+        ],
+        "boxes": [
+          {
+            "x": 28.38,
+            "y": 81.33,
+            "width": 7.5,
+            "height": 10.89
+          }
+        ]
+      },
+      {
+        "id": "glenoid-fossa",
+        "answer": "Glenoid fossa",
+        "aliases": [
+          "glenoid",
+          "glenoid cavity"
+        ],
+        "boxes": [
+          {
+            "x": 67.88,
+            "y": 91.33,
+            "width": 12.62,
+            "height": 3.11
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shoulder-y",
+    "section": "upper-limb",
+    "modality": "X-ray",
+    "view": "Y-view",
+    "title": "Shoulder Y-view",
+    "imagePath": "/scans/image11.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "clavicle",
+        "answer": "Clavicle",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 31.13,
+            "y": 9.56,
+            "width": 6.88,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "acromion",
+        "answer": "Acromion",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 79.38,
+            "y": 13.33,
+            "width": 9.0,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "humeral-head",
+        "answer": "Humeral head",
+        "aliases": [
+          "head of humerus"
+        ],
+        "boxes": [
+          {
+            "x": 80.0,
+            "y": 26.22,
+            "width": 12.75,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "coracoid-process",
+        "answer": "Coracoid process",
+        "aliases": [
+          "coracoid"
+        ],
+        "boxes": [
+          {
+            "x": 30.38,
+            "y": 28.89,
+            "width": 10.12,
+            "height": 11.56
+          }
+        ]
+      },
+      {
+        "id": "inferior-angle-of-scapula",
+        "answer": "Inferior angle of scapula",
+        "aliases": [
+          "inferior angle"
+        ],
+        "boxes": [
+          {
+            "x": 79.88,
+            "y": 66.67,
+            "width": 12.62,
+            "height": 7.11
+          }
+        ]
+      },
+      {
+        "id": "humeral-shaft",
+        "answer": "Humeral shaft",
+        "aliases": [
+          "shaft of humerus"
+        ],
+        "boxes": [
+          {
+            "x": 80.0,
+            "y": 82.0,
+            "width": 13.38,
+            "height": 2.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "elbow-lateral",
+    "section": "upper-limb",
+    "modality": "X-ray",
+    "view": "Lateral",
+    "title": "Elbow lateral",
+    "imagePath": "/scans/image12.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "radial-head",
+        "answer": "Radial head",
+        "aliases": [
+          "head of radius"
+        ],
+        "boxes": [
+          {
+            "x": 60.5,
+            "y": 4.67,
+            "width": 10.25,
+            "height": 2.67
+          }
+        ]
+      },
+      {
+        "id": "radial-neck",
+        "answer": "Radial neck",
+        "aliases": [
+          "neck of radius"
+        ],
+        "boxes": [
+          {
+            "x": 73.12,
+            "y": 10.67,
+            "width": 10.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "humeral-shaft",
+        "answer": "Humeral shaft",
+        "aliases": [
+          "shaft of humerus"
+        ],
+        "boxes": [
+          {
+            "x": 30.12,
+            "y": 24.89,
+            "width": 8.12,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "radial-tuberosity",
+        "answer": "Radial tuberosity",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 85.38,
+            "y": 18.67,
+            "width": 9.75,
+            "height": 7.11
+          }
+        ]
+      },
+      {
+        "id": "radius-shaft",
+        "answer": "Radius shaft",
+        "aliases": [
+          "radial shaft",
+          "shaft of radius"
+        ],
+        "boxes": [
+          {
+            "x": 85.38,
+            "y": 33.33,
+            "width": 11.0,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "ulna-shaft",
+        "answer": "Ulna shaft",
+        "aliases": [
+          "ulnar shaft",
+          "shaft of ulna"
+        ],
+        "boxes": [
+          {
+            "x": 85.88,
+            "y": 58.0,
+            "width": 9.5,
+            "height": 3.11
+          }
+        ]
+      },
+      {
+        "id": "olecranon-process",
+        "answer": "Olecranon process",
+        "aliases": [
+          "olecranon"
+        ],
+        "boxes": [
+          {
+            "x": 29.62,
+            "y": 66.44,
+            "width": 9.88,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "trochlear",
+        "answer": "Trochlear",
+        "aliases": [
+          "trochlea",
+          "trochlea of humerus",
+          "humeral trochlea"
+        ],
+        "boxes": [
+          {
+            "x": 48.75,
+            "y": 85.56,
+            "width": 9.5,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "coronoid-process",
+        "answer": "Coronoid process",
+        "aliases": [
+          "coronoid"
+        ],
+        "boxes": [
+          {
+            "x": 68.75,
+            "y": 83.56,
+            "width": 8.75,
+            "height": 6.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "elbow-ap",
+    "section": "upper-limb",
+    "modality": "X-ray",
+    "view": "AP / frontal",
+    "title": "Elbow AP",
+    "imagePath": "/scans/image13.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "humerus",
+        "answer": "Humerus",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 85.5,
+            "y": 8.22,
+            "width": 8.12,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "lateral-supracondylar-ridge",
+        "answer": "Lateral supracondylar ridge",
+        "aliases": [
+          "lateral supracondylar line"
+        ],
+        "boxes": [
+          {
+            "x": 37.88,
+            "y": 18.22,
+            "width": 13.75,
+            "height": 10.89
+          }
+        ]
+      },
+      {
+        "id": "medial-supracondylar-ridge",
+        "answer": "Medial supracondylar ridge",
+        "aliases": [
+          "medial supracondylar line"
+        ],
+        "boxes": [
+          {
+            "x": 85.62,
+            "y": 19.33,
+            "width": 13.63,
+            "height": 10.89
+          }
+        ]
+      },
+      {
+        "id": "lateral-epicondyle",
+        "answer": "Lateral epicondyle",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 37.75,
+            "y": 33.11,
+            "width": 9.75,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "medial-epicondyle",
+        "answer": "Medial epicondyle",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 85.25,
+            "y": 36.67,
+            "width": 9.75,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "capitulum",
+        "answer": "Capitulum",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 38.25,
+            "y": 48.67,
+            "width": 9.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "olecranon-fossa",
+        "answer": "Olecranon fossa",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 84.88,
+            "y": 48.89,
+            "width": 9.88,
+            "height": 7.11
+          }
+        ]
+      },
+      {
+        "id": "radial-head",
+        "answer": "Radial head",
+        "aliases": [
+          "head of radius"
+        ],
+        "boxes": [
+          {
+            "x": 37.25,
+            "y": 58.44,
+            "width": 8.0,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "radial-neck",
+        "answer": "Radial neck",
+        "aliases": [
+          "neck of radius"
+        ],
+        "boxes": [
+          {
+            "x": 37.12,
+            "y": 64.89,
+            "width": 10.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "humeroulnar-joint",
+        "answer": "Humeroulnar joint",
+        "aliases": [
+          "ulnohumeral joint"
+        ],
+        "boxes": [
+          {
+            "x": 85.0,
+            "y": 63.11,
+            "width": 12.62,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "radial-tuberosity",
+        "answer": "Radial tuberosity",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 37.0,
+            "y": 71.33,
+            "width": 9.88,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "ulnar-shaft",
+        "answer": "Ulnar shaft",
+        "aliases": [
+          "ulna shaft"
+        ],
+        "boxes": [
+          {
+            "x": 85.0,
+            "y": 80.89,
+            "width": 10.62,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "radius-shaft",
+        "answer": "Radius shaft",
+        "aliases": [
+          "radial shaft"
+        ],
+        "boxes": [
+          {
+            "x": 36.5,
+            "y": 84.89,
+            "width": 11.0,
+            "height": 2.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wrist-ap",
+    "section": "upper-limb",
+    "modality": "X-ray",
+    "view": "AP / frontal",
+    "title": "Wrist AP",
+    "imagePath": "/scans/image14.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "trapezoid",
+        "answer": "Trapezoid",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 30.25,
+            "y": 39.11,
+            "width": 7.62,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "hamate",
+        "answer": "Hamate",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 73.12,
+            "y": 40.67,
+            "width": 6.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "trapezium",
+        "answer": "Trapezium",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 27.88,
+            "y": 44.67,
+            "width": 9.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "capitate",
+        "answer": "Capitate",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 73.12,
+            "y": 46.67,
+            "width": 7.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "scaphoid",
+        "answer": "Scaphoid",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 29.0,
+            "y": 50.22,
+            "width": 8.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "pisiform",
+        "answer": "Pisiform",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 73.12,
+            "y": 53.56,
+            "width": 7.75,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "lunate",
+        "answer": "Lunate",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 30.25,
+            "y": 56.67,
+            "width": 6.0,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "triquetral",
+        "answer": "Triquetral",
+        "aliases": [
+          "triquetrum"
+        ],
+        "boxes": [
+          {
+            "x": 72.62,
+            "y": 60.22,
+            "width": 9.62,
+            "height": 3.11
+          }
+        ]
+      },
+      {
+        "id": "radial-styloid",
+        "answer": "Radial styloid",
+        "aliases": [
+          "radial styloid process",
+          "styloid process of radius"
+        ],
+        "boxes": [
+          {
+            "x": 25.0,
+            "y": 67.78,
+            "width": 12.5,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "ulnar-styloid",
+        "answer": "Ulnar styloid",
+        "aliases": [
+          "ulnar styloid process",
+          "styloid process of ulna"
+        ],
+        "boxes": [
+          {
+            "x": 72.88,
+            "y": 69.33,
+            "width": 12.25,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "radius",
+        "answer": "Radius",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 30.63,
+            "y": 74.44,
+            "width": 5.88,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "ulna",
+        "answer": "Ulna",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 73.75,
+            "y": 81.33,
+            "width": 4.5,
+            "height": 2.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wrist-lateral",
+    "section": "upper-limb",
+    "modality": "X-ray",
+    "view": "Lateral",
+    "title": "Wrist lateral",
+    "imagePath": "/scans/image15.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "first-metacarpal",
+        "answer": "1st metacarpal",
+        "aliases": [
+          "first metacarpal",
+          "thumb metacarpal"
+        ],
+        "boxes": [
+          {
+            "x": 27.5,
+            "y": 24.67,
+            "width": 12.25,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "capitate",
+        "answer": "Capitate",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 76.0,
+            "y": 31.11,
+            "width": 7.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "trapezium",
+        "answer": "Trapezium",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 31.25,
+            "y": 35.33,
+            "width": 9.0,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "scaphoid",
+        "answer": "Scaphoid",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 32.0,
+            "y": 41.56,
+            "width": 8.25,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "lunate",
+        "answer": "Lunate",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 33.88,
+            "y": 48.0,
+            "width": 6.12,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "ulnar-styloid",
+        "answer": "Ulnar styloid",
+        "aliases": [
+          "ulnar styloid process"
+        ],
+        "boxes": [
+          {
+            "x": 75.75,
+            "y": 53.78,
+            "width": 12.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "radius",
+        "answer": "Radius",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 33.5,
+            "y": 59.11,
+            "width": 6.0,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "ulna",
+        "answer": "Ulna",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 76.62,
+            "y": 65.78,
+            "width": 4.5,
+            "height": 2.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hand-ap",
+    "section": "upper-limb",
+    "modality": "X-ray",
+    "view": "AP / frontal",
+    "title": "Hand AP",
+    "imagePath": "/scans/image16.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "distal-phalanges",
+        "answer": "Distal phalanges",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 55.25,
+            "y": 3.33,
+            "width": 15.0,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "middle-phalanges",
+        "answer": "Middle phalanges",
+        "aliases": [
+          "middle phalanges A-D",
+          "intermediate phalanges"
+        ],
+        "boxes": [
+          {
+            "x": 80.5,
+            "y": 24.0,
+            "width": 12.62,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "proximal-phalanges",
+        "answer": "Proximal phalanges",
+        "aliases": [
+          "proximal phalanges I-V",
+          "proximal phalanges 1-5"
+        ],
+        "boxes": [
+          {
+            "x": 30.12,
+            "y": 42.22,
+            "width": 12.0,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "dip-joint",
+        "answer": "Distal interphalangeal joint",
+        "aliases": [
+          "DIP joint",
+          "distal IP joint"
+        ],
+        "boxes": [
+          {
+            "x": 78.62,
+            "y": 38.89,
+            "width": 20.0,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "pip-joint",
+        "answer": "Proximal interphalangeal joint",
+        "aliases": [
+          "PIP joint",
+          "proximal IP joint"
+        ],
+        "boxes": [
+          {
+            "x": 78.62,
+            "y": 49.33,
+            "width": 20.0,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "mcp-joint",
+        "answer": "Metacarpophalangeal joint",
+        "aliases": [
+          "metacarpalphalangeal joint",
+          "MCP joint",
+          "MP joint"
+        ],
+        "boxes": [
+          {
+            "x": 78.75,
+            "y": 60.44,
+            "width": 19.88,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "metacarpals",
+        "answer": "Metacarpals",
+        "aliases": [
+          "metacarpals 1-5",
+          "metacarpals 1 to 5"
+        ],
+        "boxes": [
+          {
+            "x": 28.25,
+            "y": 64.89,
+            "width": 14.0,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "metacarpal-head",
+        "answer": "Metacarpal head",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 78.62,
+            "y": 70.44,
+            "width": 15.12,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "metacarpal-base",
+        "answer": "Metacarpal base",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 78.75,
+            "y": 79.33,
+            "width": 14.5,
+            "height": 2.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hand-lateral",
+    "section": "upper-limb",
+    "modality": "X-ray",
+    "view": "Lateral",
+    "title": "Hand lateral",
+    "imagePath": "/scans/image17.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "phalanges",
+        "answer": "Phalanges",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 78.5,
+            "y": 22.89,
+            "width": 9.5,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "first-metacarpal",
+        "answer": "1st metacarpal",
+        "aliases": [
+          "first metacarpal"
+        ],
+        "boxes": [
+          {
+            "x": 31.25,
+            "y": 54.67,
+            "width": 13.25,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "metacarpals",
+        "answer": "Metacarpals",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 78.0,
+            "y": 53.11,
+            "width": 11.25,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "scaphoid",
+        "answer": "Scaphoid",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 35.88,
+            "y": 71.56,
+            "width": 8.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "carpus",
+        "answer": "Carpus",
+        "aliases": [
+          "carpal bones",
+          "carpals"
+        ],
+        "boxes": [
+          {
+            "x": 78.0,
+            "y": 70.0,
+            "width": 6.25,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "lunate",
+        "answer": "Lunate",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 37.62,
+            "y": 79.11,
+            "width": 6.12,
+            "height": 2.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cervical-lateral",
+    "section": "trunk",
+    "modality": "X-ray",
+    "view": "Lateral",
+    "title": "Cervical spine lateral",
+    "imagePath": "/scans/image18.png",
+    "width": 640,
+    "height": 360,
+    "labels": [
+      {
+        "id": "anterior-arch-of-atlas",
+        "answer": "Anterior arch of atlas",
+        "aliases": [
+          "anterior arch of C1",
+          "anterior tubercle of atlas"
+        ],
+        "boxes": [
+          {
+            "x": 23.6,
+            "y": 18.3,
+            "width": 13.4,
+            "height": 8.4
+          }
+        ]
+      },
+      {
+        "id": "dens",
+        "answer": "Dens (C2)",
+        "aliases": [
+          "dens",
+          "odontoid",
+          "odontoid process",
+          "dens of C2",
+          "C2 dens"
+        ],
+        "boxes": [
+          {
+            "x": 27.19,
+            "y": 24.44,
+            "width": 9.69,
+            "height": 6.39
+          }
+        ]
+      },
+      {
+        "id": "posterior-arch-of-atlas",
+        "answer": "Posterior arch of atlas",
+        "aliases": [
+          "posterior arch of C1"
+        ],
+        "boxes": [
+          {
+            "x": 77.66,
+            "y": 25.56,
+            "width": 13.59,
+            "height": 7.22
+          }
+        ]
+      },
+      {
+        "id": "spinous-process-of-c2",
+        "answer": "Spinous process of C2",
+        "aliases": [
+          "C2 spinous process",
+          "spinous process of axis"
+        ],
+        "boxes": [
+          {
+            "x": 77.66,
+            "y": 35.83,
+            "width": 14.37,
+            "height": 6.94
+          }
+        ]
+      },
+      {
+        "id": "inferior-articular-process",
+        "answer": "Inferior articular process",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 77.66,
+            "y": 48.06,
+            "width": 16.56,
+            "height": 6.94
+          }
+        ]
+      },
+      {
+        "id": "trachea",
+        "answer": "Trachea",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 29.22,
+            "y": 54.17,
+            "width": 7.66,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "superior-articular-process",
+        "answer": "Superior articular process",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 77.66,
+            "y": 60.0,
+            "width": 17.03,
+            "height": 6.94
+          }
+        ]
+      },
+      {
+        "id": "intervertebral-disc",
+        "answer": "Intervertebral disc",
+        "aliases": [
+          "intervertebral disk",
+          "IV disc"
+        ],
+        "boxes": [
+          {
+            "x": 19.53,
+            "y": 64.44,
+            "width": 17.5,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "body-of-c7",
+        "answer": "Body of C7",
+        "aliases": [
+          "C7 body",
+          "vertebral body of C7"
+        ],
+        "boxes": [
+          {
+            "x": 27.66,
+            "y": 71.67,
+            "width": 9.53,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "lamina",
+        "answer": "Lamina",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 77.81,
+            "y": 70.28,
+            "width": 6.56,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "apophyseal-joint",
+        "answer": "Apophyseal joint",
+        "aliases": [
+          "facet joint",
+          "zygapophyseal joint",
+          "zygapophysial joint"
+        ],
+        "boxes": [
+          {
+            "x": 77.66,
+            "y": 77.22,
+            "width": 15.0,
+            "height": 3.06
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cervical-ap",
+    "section": "trunk",
+    "modality": "X-ray",
+    "view": "AP / frontal",
+    "title": "Cervical spine AP",
+    "imagePath": "/scans/image19.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "superior-articular-process",
+        "answer": "Superior articular process",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 70.38,
+            "y": 27.11,
+            "width": 17.0,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "intervertebral-disc-space",
+        "answer": "Intervertebral disc space",
+        "aliases": [
+          "disc space",
+          "intervertebral disk space",
+          "IV disc space"
+        ],
+        "boxes": [
+          {
+            "x": 27.88,
+            "y": 36.44,
+            "width": 13.12,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "inferior-articular-process",
+        "answer": "Inferior articular process",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 70.38,
+            "y": 37.78,
+            "width": 16.5,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "spinous-process",
+        "answer": "Spinous process",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 27.12,
+            "y": 46.0,
+            "width": 14.37,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "pedicle",
+        "answer": "Pedicle",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 70.25,
+            "y": 47.56,
+            "width": 6.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "body-of-c7",
+        "answer": "Body of C7",
+        "aliases": [
+          "C7 body"
+        ],
+        "boxes": [
+          {
+            "x": 31.75,
+            "y": 52.67,
+            "width": 9.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "first-rib",
+        "answer": "1st rib",
+        "aliases": [
+          "first rib"
+        ],
+        "boxes": [
+          {
+            "x": 70.38,
+            "y": 54.67,
+            "width": 5.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "body-of-t1",
+        "answer": "Body of T1",
+        "aliases": [
+          "T1 body"
+        ],
+        "boxes": [
+          {
+            "x": 32.12,
+            "y": 60.44,
+            "width": 9.25,
+            "height": 2.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thoracic-ap",
+    "section": "trunk",
+    "modality": "X-ray",
+    "view": "AP / frontal",
+    "title": "Thoracic spine AP",
+    "imagePath": "/scans/image20.png",
+    "width": 640,
+    "height": 360,
+    "labels": [
+      {
+        "id": "first-rib",
+        "answer": "1st rib",
+        "aliases": [
+          "first rib"
+        ],
+        "boxes": [
+          {
+            "x": 71.09,
+            "y": 9.17,
+            "width": 5.0,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "clavicle",
+        "answer": "Clavicle",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 36.09,
+            "y": 13.33,
+            "width": 7.5,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "spinous-process",
+        "answer": "Spinous process",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 29.22,
+            "y": 24.17,
+            "width": 14.37,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "pedicle",
+        "answer": "Pedicle",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 36.88,
+            "y": 37.78,
+            "width": 6.56,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "sixth-posterior-rib",
+        "answer": "6th posterior rib",
+        "aliases": [
+          "sixth posterior rib",
+          "posterior rib"
+        ],
+        "boxes": [
+          {
+            "x": 70.31,
+            "y": 37.5,
+            "width": 14.84,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "intervertebral-disc",
+        "answer": "Intervertebral disc",
+        "aliases": [
+          "intervertebral disk"
+        ],
+        "boxes": [
+          {
+            "x": 25.31,
+            "y": 59.44,
+            "width": 17.5,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "transverse-process",
+        "answer": "Transverse process",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 33.12,
+            "y": 66.11,
+            "width": 10.31,
+            "height": 6.94
+          }
+        ]
+      },
+      {
+        "id": "thoracic-body",
+        "answer": "Thoracic body (T10)",
+        "aliases": [
+          "thoracic body",
+          "T10",
+          "T10 body",
+          "body of T10",
+          "vertebral body T10"
+        ],
+        "boxes": [
+          {
+            "x": 71.25,
+            "y": 70.0,
+            "width": 17.03,
+            "height": 3.06
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thoracic-lateral",
+    "section": "trunk",
+    "modality": "X-ray",
+    "view": "Lateral",
+    "title": "Thoracic spine lateral",
+    "imagePath": "/scans/image21.png",
+    "width": 640,
+    "height": 360,
+    "labels": [
+      {
+        "id": "humerus",
+        "answer": "Humerus",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 73.59,
+            "y": 17.22,
+            "width": 8.28,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "intervertebral-disc",
+        "answer": "Intervertebral disc",
+        "aliases": [
+          "intervertebral disk"
+        ],
+        "boxes": [
+          {
+            "x": 24.53,
+            "y": 44.72,
+            "width": 17.5,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "intervertebral-foramen",
+        "answer": "Intervertebral foramen",
+        "aliases": [
+          "neural foramen",
+          "IV foramen"
+        ],
+        "boxes": [
+          {
+            "x": 28.91,
+            "y": 56.39,
+            "width": 13.59,
+            "height": 6.94
+          }
+        ]
+      },
+      {
+        "id": "thoracic-body",
+        "answer": "Thoracic body (T10)",
+        "aliases": [
+          "thoracic body",
+          "T10",
+          "body of T10"
+        ],
+        "boxes": [
+          {
+            "x": 72.81,
+            "y": 59.72,
+            "width": 17.5,
+            "height": 3.61
+          }
+        ]
+      },
+      {
+        "id": "pedicle",
+        "answer": "Pedicle",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 34.69,
+            "y": 67.5,
+            "width": 6.56,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "twelfth-rib",
+        "answer": "12 rib",
+        "aliases": [
+          "12th rib",
+          "twelfth rib",
+          "rib 12"
+        ],
+        "boxes": [
+          {
+            "x": 74.38,
+            "y": 84.72,
+            "width": 5.16,
+            "height": 3.06
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lumbar-ap",
+    "section": "trunk",
+    "modality": "X-ray",
+    "view": "AP / frontal",
+    "title": "Lumbar spine AP",
+    "imagePath": "/scans/image22.png",
+    "width": 640,
+    "height": 360,
+    "labels": [
+      {
+        "id": "twelfth-rib",
+        "answer": "12 rib",
+        "aliases": [
+          "12th rib",
+          "twelfth rib"
+        ],
+        "boxes": [
+          {
+            "x": 80.31,
+            "y": 9.44,
+            "width": 5.16,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "transverse-process",
+        "answer": "Transverse process",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 30.31,
+            "y": 23.61,
+            "width": 16.56,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "pedicle",
+        "answer": "Pedicle",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 80.62,
+            "y": 22.22,
+            "width": 6.56,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "psoas-muscle",
+        "answer": "Psoas muscle",
+        "aliases": [
+          "psoas",
+          "psoas major"
+        ],
+        "boxes": [
+          {
+            "x": 34.53,
+            "y": 34.44,
+            "width": 12.03,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "body-of-l3",
+        "answer": "Body of L3",
+        "aliases": [
+          "L3 body",
+          "L3"
+        ],
+        "boxes": [
+          {
+            "x": 80.62,
+            "y": 35.56,
+            "width": 9.22,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "intervertebral-disc",
+        "answer": "Intervertebral disc",
+        "aliases": [
+          "intervertebral disk"
+        ],
+        "boxes": [
+          {
+            "x": 28.44,
+            "y": 40.28,
+            "width": 17.5,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "spinous-process",
+        "answer": "Spinous process",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 80.31,
+            "y": 45.28,
+            "width": 14.37,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "sacroiliac-joint",
+        "answer": "Sacroiliac joint",
+        "aliases": [
+          "SI joint"
+        ],
+        "boxes": [
+          {
+            "x": 32.97,
+            "y": 65.0,
+            "width": 14.06,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "ala-of-sacrum",
+        "answer": "Ala of sacrum",
+        "aliases": [
+          "sacral ala",
+          "ala"
+        ],
+        "boxes": [
+          {
+            "x": 80.31,
+            "y": 64.17,
+            "width": 12.97,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "sacrum",
+        "answer": "Sacrum",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 80.62,
+            "y": 73.33,
+            "width": 7.03,
+            "height": 3.06
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lumbar-lateral",
+    "section": "trunk",
+    "modality": "X-ray",
+    "view": "Lateral",
+    "title": "Lumbar spine lateral",
+    "imagePath": "/scans/image23.png",
+    "width": 640,
+    "height": 360,
+    "labels": [
+      {
+        "id": "intervertebral-foramen",
+        "answer": "Intervertebral foramen",
+        "aliases": [
+          "neural foramen"
+        ],
+        "boxes": [
+          {
+            "x": 30.78,
+            "y": 23.33,
+            "width": 21.41,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "spinous-process",
+        "answer": "Spinous process",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 37.66,
+            "y": 31.94,
+            "width": 14.37,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "superior-vertebral-notch",
+        "answer": "Superior vertebral notch",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 29.06,
+            "y": 40.0,
+            "width": 23.12,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "inferior-vertebral-notch",
+        "answer": "Inferior vertebral notch",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 29.38,
+            "y": 45.28,
+            "width": 21.88,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "intervertebral-disc",
+        "answer": "Intervertebral disc",
+        "aliases": [
+          "intervertebral disk"
+        ],
+        "boxes": [
+          {
+            "x": 78.59,
+            "y": 43.06,
+            "width": 17.03,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "inferior-articular-process",
+        "answer": "Inferior articular process",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 28.28,
+            "y": 53.89,
+            "width": 23.75,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "superior-articular-process",
+        "answer": "Superior articular process",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 27.66,
+            "y": 60.83,
+            "width": 24.38,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "vertebral-body",
+        "answer": "Vertebral body (L4)",
+        "aliases": [
+          "vertebral body",
+          "L4",
+          "body of L4",
+          "L4 body"
+        ],
+        "boxes": [
+          {
+            "x": 77.5,
+            "y": 59.17,
+            "width": 17.03,
+            "height": 3.61
+          }
+        ]
+      },
+      {
+        "id": "iliac-crest",
+        "answer": "Iliac crest",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 42.66,
+            "y": 71.67,
+            "width": 9.06,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "l5-s1-joint",
+        "answer": "L5 S1 joint",
+        "aliases": [
+          "L5/S1 joint",
+          "lumbosacral joint",
+          "L5-S1",
+          "lumbosacral junction"
+        ],
+        "boxes": [
+          {
+            "x": 78.12,
+            "y": 74.72,
+            "width": 9.38,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "sacrum",
+        "answer": "Sacrum",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 78.59,
+            "y": 83.33,
+            "width": 7.19,
+            "height": 3.06
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chest-pa",
+    "section": "trunk",
+    "modality": "X-ray",
+    "view": "PA",
+    "title": "Chest / thorax PA",
+    "imagePath": "/scans/image24.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "trachea",
+        "answer": "Trachea",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 29.12,
+            "y": 12.44,
+            "width": 7.62,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "clavicle",
+        "answer": "Clavicle",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 89.38,
+            "y": 12.44,
+            "width": 7.38,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "right-lung",
+        "answer": "Right lung",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 27.38,
+            "y": 29.78,
+            "width": 9.62,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "aortic-arch",
+        "answer": "Aortic arch",
+        "aliases": [
+          "aortic knob",
+          "arch of aorta"
+        ],
+        "boxes": [
+          {
+            "x": 89.5,
+            "y": 26.0,
+            "width": 6.12,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "posterior-rib",
+        "answer": "Posterior rib",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 89.62,
+            "y": 37.78,
+            "width": 8.88,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "hilar-vessels",
+        "answer": "Hilar vessels/shadow",
+        "aliases": [
+          "hilar vessels",
+          "hilar shadow",
+          "hilum",
+          "hilar markings"
+        ],
+        "boxes": [
+          {
+            "x": 23.62,
+            "y": 44.44,
+            "width": 12.38,
+            "height": 7.33
+          }
+        ]
+      },
+      {
+        "id": "left-lung",
+        "answer": "Left lung",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 89.5,
+            "y": 52.44,
+            "width": 8.25,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "heart",
+        "answer": "Heart (left ventricle)",
+        "aliases": [
+          "heart",
+          "left ventricle",
+          "left ventricular border"
+        ],
+        "boxes": [
+          {
+            "x": 89.5,
+            "y": 62.44,
+            "width": 9.88,
+            "height": 7.33
+          }
+        ]
+      },
+      {
+        "id": "diaphragm",
+        "answer": "Diaphragm (right hemidiaphragm)",
+        "aliases": [
+          "diaphragm",
+          "right hemidiaphragm",
+          "right dome of diaphragm"
+        ],
+        "boxes": [
+          {
+            "x": 21.25,
+            "y": 83.33,
+            "width": 15.38,
+            "height": 7.33
+          }
+        ]
+      },
+      {
+        "id": "costophrenic-angle",
+        "answer": "Costophrenic angle",
+        "aliases": [
+          "costophrenic recess",
+          "CP angle"
+        ],
+        "boxes": [
+          {
+            "x": 87.75,
+            "y": 83.33,
+            "width": 12.25,
+            "height": 6.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brain-mri-sagittal",
+    "section": "brain",
+    "modality": "MRI",
+    "view": "Sagittal",
+    "title": "Brain MRI sagittal",
+    "imagePath": "/scans/image25.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "lobes-of-cerebrum",
+        "answer": "Lobes of the cerebrum",
+        "aliases": [
+          "cerebrum",
+          "cerebral lobes",
+          "lobes of cerebrum A-C"
+        ],
+        "boxes": [
+          {
+            "x": 74.5,
+            "y": 7.11,
+            "width": 22.88,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "frontal-lobe",
+        "answer": "Frontal lobe",
+        "aliases": [
+          "frontal",
+          "A frontal",
+          "A frontal lobe"
+        ],
+        "boxes": [
+          {
+            "x": 82.88,
+            "y": 12.44,
+            "width": 9.75,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "parietal-lobe",
+        "answer": "Parietal lobe",
+        "aliases": [
+          "parietal",
+          "B parietal"
+        ],
+        "boxes": [
+          {
+            "x": 82.88,
+            "y": 14.22,
+            "width": 9.75,
+            "height": 5.11
+          }
+        ]
+      },
+      {
+        "id": "occipital-lobe",
+        "answer": "Occipital lobe",
+        "aliases": [
+          "occipital",
+          "C occipital"
+        ],
+        "boxes": [
+          {
+            "x": 81.25,
+            "y": 18.22,
+            "width": 12.25,
+            "height": 7.11
+          }
+        ]
+      },
+      {
+        "id": "brainstem",
+        "answer": "Brainstem",
+        "aliases": [
+          "brain stem",
+          "brainstem F-H"
+        ],
+        "boxes": [
+          {
+            "x": 22.38,
+            "y": 48.44,
+            "width": 12.25,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "midbrain",
+        "answer": "Midbrain",
+        "aliases": [
+          "F midbrain",
+          "mesencephalon"
+        ],
+        "boxes": [
+          {
+            "x": 22.38,
+            "y": 50.22,
+            "width": 12.25,
+            "height": 5.56
+          }
+        ]
+      },
+      {
+        "id": "pons",
+        "answer": "Pons",
+        "aliases": [
+          "G pons"
+        ],
+        "boxes": [
+          {
+            "x": 23.12,
+            "y": 54.67,
+            "width": 8.5,
+            "height": 5.11
+          }
+        ]
+      },
+      {
+        "id": "medulla-oblongata",
+        "answer": "Medulla oblongata",
+        "aliases": [
+          "medulla",
+          "H medulla oblongata"
+        ],
+        "boxes": [
+          {
+            "x": 23.12,
+            "y": 58.67,
+            "width": 11.88,
+            "height": 9.11
+          }
+        ]
+      },
+      {
+        "id": "cerebellum",
+        "answer": "Cerebellum",
+        "aliases": [
+          "D cerebellum"
+        ],
+        "boxes": [
+          {
+            "x": 85.75,
+            "y": 69.11,
+            "width": 12.75,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "thalamus",
+        "answer": "Thalamus",
+        "aliases": [
+          "E thalamus"
+        ],
+        "boxes": [
+          {
+            "x": 23.12,
+            "y": 77.56,
+            "width": 11.25,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "spinal-cord",
+        "answer": "Spinal cord",
+        "aliases": [
+          "I spinal cord",
+          "cord"
+        ],
+        "boxes": [
+          {
+            "x": 84.38,
+            "y": 81.11,
+            "width": 12.62,
+            "height": 2.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brain-mri-coronal",
+    "section": "brain",
+    "modality": "MRI",
+    "view": "Coronal",
+    "title": "Brain MRI coronal",
+    "imagePath": "/scans/image26.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "frontal-lobe",
+        "answer": "Frontal lobe",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 85.0,
+            "y": 13.56,
+            "width": 11.0,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "lateral-ventricle",
+        "answer": "Lateral ventricle",
+        "aliases": [
+          "lateral ventricles"
+        ],
+        "boxes": [
+          {
+            "x": 31.87,
+            "y": 28.44,
+            "width": 8.12,
+            "height": 6.67
+          }
+        ]
+      },
+      {
+        "id": "thalamus",
+        "answer": "Thalamus",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 32.12,
+            "y": 42.67,
+            "width": 8.75,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "parietal-lobe",
+        "answer": "Parietal lobe",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 89.5,
+            "y": 40.0,
+            "width": 7.25,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "midbrain",
+        "answer": "Midbrain",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 32.0,
+            "y": 60.0,
+            "width": 8.12,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "temporal-lobe",
+        "answer": "Temporal lobe",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 90.62,
+            "y": 59.11,
+            "width": 8.62,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "pons",
+        "answer": "Pons",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 32.0,
+            "y": 70.44,
+            "width": 4.5,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "medulla-oblongata",
+        "answer": "Medulla oblongata",
+        "aliases": [
+          "medulla"
+        ],
+        "boxes": [
+          {
+            "x": 32.0,
+            "y": 78.89,
+            "width": 9.62,
+            "height": 6.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brain-ct-sagittal",
+    "section": "brain",
+    "modality": "CT",
+    "view": "Sagittal",
+    "title": "Brain CT sagittal",
+    "imagePath": "/scans/image27.png",
+    "width": 800,
+    "height": 450,
+    "labels": [
+      {
+        "id": "cerebrum",
+        "answer": "Cerebrum",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 33.25,
+            "y": 13.56,
+            "width": 8.88,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "cerebellum",
+        "answer": "Cerebellum",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 85.0,
+            "y": 13.56,
+            "width": 10.25,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "pituitary-gland",
+        "answer": "Pituitary gland",
+        "aliases": [
+          "pituitary",
+          "hypophysis"
+        ],
+        "boxes": [
+          {
+            "x": 33.62,
+            "y": 34.67,
+            "width": 8.25,
+            "height": 6.89
+          }
+        ]
+      },
+      {
+        "id": "midbrain",
+        "answer": "Midbrain",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 88.75,
+            "y": 53.56,
+            "width": 8.12,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "pons",
+        "answer": "Pons",
+        "aliases": [],
+        "boxes": [
+          {
+            "x": 88.75,
+            "y": 65.11,
+            "width": 4.5,
+            "height": 2.89
+          }
+        ]
+      },
+      {
+        "id": "medulla-oblongata",
+        "answer": "Medulla oblongata",
+        "aliases": [
+          "medulla"
+        ],
+        "boxes": [
+          {
+            "x": 87.88,
+            "y": 78.0,
+            "width": 9.75,
+            "height": 6.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brain-mri-axial",
+    "section": "brain",
+    "modality": "MRI",
+    "view": "Axial",
+    "title": "Brain MRI axial",
+    "imagePath": "/scans/image28.png",
+    "width": 640,
+    "height": 360,
+    "labels": [
+      {
+        "id": "frontal-lobe",
+        "answer": "Frontal lobe",
+        "aliases": [
+          "A frontal lobe",
+          "frontal"
+        ],
+        "boxes": [
+          {
+            "x": 25.62,
+            "y": 39.72,
+            "width": 14.06,
+            "height": 3.06
+          }
+        ]
+      },
+      {
+        "id": "parietal-lobe",
+        "answer": "Parietal lobe",
+        "aliases": [
+          "B parietal lobe",
+          "parietal"
+        ],
+        "boxes": [
+          {
+            "x": 25.78,
+            "y": 66.39,
+            "width": 10.16,
+            "height": 6.94
+          }
+        ]
+      },
+      {
+        "id": "primary-motor-cortex",
+        "answer": "Primary motor cortex (M1)",
+        "aliases": [
+          "primary motor cortex",
+          "motor cortex",
+          "M1",
+          "precentral gyrus"
+        ],
+        "boxes": [
+          {
+            "x": 88.44,
+            "y": 33.06,
+            "width": 7.5,
+            "height": 15.28
+          }
+        ]
+      },
+      {
+        "id": "central-gyrus",
+        "answer": "Central gyrus",
+        "aliases": [
+          "central sulcus"
+        ],
+        "boxes": [
+          {
+            "x": 88.28,
+            "y": 51.11,
+            "width": 6.72,
+            "height": 7.22
+          }
+        ]
+      },
+      {
+        "id": "primary-sensory-cortex",
+        "answer": "Primary sensory cortex (S1)",
+        "aliases": [
+          "primary sensory cortex",
+          "sensory cortex",
+          "S1",
+          "primary somatosensory cortex",
+          "postcentral gyrus"
+        ],
+        "boxes": [
+          {
+            "x": 88.28,
+            "y": 64.72,
+            "width": 9.69,
+            "height": 11.39
+          }
+        ]
+      }
+    ]
+  }
+]
