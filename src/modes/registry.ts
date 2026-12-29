@@ -6,34 +6,47 @@ export interface RevisionMode {
   available: boolean;
 }
 
-/** Add a mode here, then give it a route in App.tsx. */
 export const revisionModes: RevisionMode[] = [
   {
     id: "image-labelling",
     title: "Image labelling",
     description: "Name the masked landmarks on the HCT358 scans.",
-    path: "/",
+    path: "/imaging",
+    available: true,
+  },
+  {
+    id: "diagrams",
+    title: "Physiological diagrams",
+    description: "7-minute diagram stations with study and exam views.",
+    path: "/diagrams",
     available: true,
   },
   {
     id: "flashcards",
     title: "Flashcards",
-    description: "Coming later.",
+    description: "Goniometry, muscle length, ligaments and palpation.",
     path: "/flashcards",
-    available: false,
+    available: true,
   },
   {
-    id: "multiple-choice",
+    id: "matching",
+    title: "Matching",
+    description: "Myotomes, reflexes, UMNL vs LMNL and Oxford grades.",
+    path: "/matching",
+    available: true,
+  },
+  {
+    id: "quiz",
     title: "Multiple choice",
-    description: "Coming later.",
-    path: "/multiple-choice",
-    available: false,
+    description: "Official nerve-integrity quiz and topic banks.",
+    path: "/quiz",
+    available: true,
   },
   {
-    id: "case-studies",
-    title: "Case studies",
-    description: "Coming later.",
-    path: "/case-studies",
-    available: false,
+    id: "pathologies",
+    title: "Pathologies",
+    description: "Eight exam conditions and adaptation prompts.",
+    path: "/pathologies",
+    available: true,
   },
 ];

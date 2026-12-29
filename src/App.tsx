@@ -1,8 +1,15 @@
 import { useEffect, useState } from "react";
 import { loadStats } from "./lib/storage";
 import { matchPath, useHashRoute } from "./lib/router";
+import { DiagramsPage } from "./pages/DiagramsPage";
+import { DiagramStudyPage } from "./pages/DiagramStudyPage";
 import { DrillPage } from "./pages/DrillPage";
+import { FlashcardsPage } from "./pages/FlashcardsPage";
 import { HomePage } from "./pages/HomePage";
+import { ImagingPage } from "./pages/ImagingPage";
+import { MatchingPage } from "./pages/MatchingPage";
+import { PathologiesPage, PathologyDetailPage } from "./pages/PathologiesPage";
+import { QuizPage } from "./pages/QuizPage";
 import { StudyPage } from "./pages/StudyPage";
 import type { StatsMap } from "./data/types";
 
@@ -10,6 +17,7 @@ export default function App() {
   const route = useHashRoute();
   const [stats, setStats] = useState<StatsMap>(() => loadStats());
   const [section, setSection] = useState("all");
+  const [examOnly, setExamOnly] = useState(true);
 
   useEffect(() => {
     const viewport = window.visualViewport;
@@ -34,10 +42,12 @@ export default function App() {
 
   if (route.path === "/drill") {
     const drillSection = route.query.get("section") || section;
+    const drillExam = route.query.get("exam") !== "0";
     return (
       <DrillPage
-        key={drillSection}
+        key={`${drillSection}-${drillExam}`}
         section={drillSection}
+        examOnly={drillExam}
         stats={stats}
         onStats={setStats}
         onSection={setSection}
@@ -45,5 +55,47 @@ export default function App() {
     );
   }
 
-  return <HomePage stats={stats} section={section} onSection={setSection} />;
+  if (route.path === "/imaging") {
+    return (
+      <ImagingPage
+        stats={stats}
+        section={section}
+        examOnly={examOnly}
+        onSection={setSection}
+        onExamOnly={setExamOnly}
+      />
+    );
+  }
+
+  if (route.path === "/diagrams") return <DiagramsPage />;
+
+  const diagram = matchPath(route.path, "/diagrams/:diagramId");
+  if (diagram) {
+    return (
+      <DiagramStudyPage
+        key={diagram.diagramId}
+        diagramId={diagram.diagramId}
+        drill={route.query.get("drill") === "1"}
+      />
+    );
+  }
+
+  if (route.path === "/flashcards") {
+    return <FlashcardsPage category={route.query.get("category") || "all"} />;
+  }
+
+  if (route.path === "/matching") return <MatchingPage />;
+
+  if (route.path === "/quiz") {
+    return <QuizPage topic={route.query.get("topic") || "all"} />;
+  }
+
+  if (route.path === "/pathologies") return <PathologiesPage />;
+
+  const pathology = matchPath(route.path, "/pathologies/:pathologyId");
+  if (pathology) {
+    return <PathologyDetailPage key={pathology.pathologyId} pathologyId={pathology.pathologyId} />;
+  }
+
+  return <HomePage stats={stats} />;
 }

@@ -1,4 +1,6 @@
 import { useMemo, useState } from "react";
+import { isExamScan } from "../data/exam";
+import { practiceForScan } from "../data/scanPractice";
 import { scanById, scans } from "../data/scans";
 import type { StatsMap } from "../data/types";
 import { AnswerPanel, type AttemptOutcome } from "../components/AnswerPanel";
@@ -31,6 +33,9 @@ export function StudyPage({ scanId, stats, onStats }: Props) {
   );
   const [awaitingNext, setAwaitingNext] = useState(false);
   const [outcome, setOutcome] = useState<AttemptOutcome | null>(null);
+  const [phasesOpen, setPhasesOpen] = useState(false);
+  const [showFunction, setShowFunction] = useState(false);
+  const [showPathology, setShowPathology] = useState(false);
 
   const label = scan?.labels[index];
   const nextScan = useMemo(() => {
@@ -118,14 +123,15 @@ export function StudyPage({ scanId, stats, onStats }: Props) {
   return (
     <main className="study-page">
       <div className="study-top">
-        <button type="button" className="text-btn" onClick={() => navigate("/")}>
-          Home
+        <button type="button" className="text-btn" onClick={() => navigate("/imaging")}>
+          Imaging
         </button>
         <div>
           <strong>{activeScan.title}</strong>
           <span className="muted">
             {" "}
             · {activeScan.modality} · {activeScan.view}
+            {isExamScan(activeScan.id) ? " · exam scan" : " · practice only"}
           </span>
         </div>
         <span className="counter">
@@ -171,6 +177,35 @@ export function StudyPage({ scanId, stats, onStats }: Props) {
             nextLabel="Next label"
           />
         )}
+        <details className="phase-drawer" open={phasesOpen} onToggle={(event) => setPhasesOpen(event.currentTarget.open)}>
+          <summary>Exam phases 2 and 3 practice</summary>
+          <p>
+            Phase 1: name the modality, body area and view. This scan is {activeScan.modality},{" "}
+            {activeScan.title}, {activeScan.view}.
+          </p>
+          <p>{practiceForScan(activeScan.id).functionPrompt}</p>
+          <button type="button" onClick={() => setShowFunction((value) => !value)}>
+            {showFunction ? "Hide function points" : "Reveal function points"}
+          </button>
+          {showFunction && (
+            <ul>
+              {practiceForScan(activeScan.id).functionPoints.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
+            </ul>
+          )}
+          <p>{practiceForScan(activeScan.id).pathologyPrompt}</p>
+          <button type="button" onClick={() => setShowPathology((value) => !value)}>
+            {showPathology ? "Hide pathology points" : "Reveal pathology points"}
+          </button>
+          {showPathology && (
+            <ul>
+              {practiceForScan(activeScan.id).pathologyPoints.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
+            </ul>
+          )}
+        </details>
         <div className="study-tools">
           <button
             type="button"
