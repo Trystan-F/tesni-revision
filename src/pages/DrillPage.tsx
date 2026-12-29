@@ -10,13 +10,14 @@ import { creditOverride, recordAttempt } from "../lib/storage";
 
 interface Props {
   section: string;
+  examOnly: boolean;
   stats: StatsMap;
   onStats: (stats: StatsMap) => void;
   onSection: (section: string) => void;
 }
 
-export function DrillPage({ section, stats, onStats, onSection }: Props) {
-  const pool = useMemo(() => scansInSection(section), [section]);
+export function DrillPage({ section, examOnly, stats, onStats, onSection }: Props) {
+  const pool = useMemo(() => scansInSection(section, examOnly), [section, examOnly]);
   const [target, setTarget] = useState(() => pickDrillTarget(pool, stats));
   const [showContext, setShowContext] = useState(false);
   const [sessionCorrect, setSessionCorrect] = useState<Set<string>>(new Set());
@@ -72,8 +73,8 @@ export function DrillPage({ section, stats, onStats, onSection }: Props) {
   return (
     <main className="study-page">
       <div className="study-top">
-        <button type="button" className="text-btn" onClick={() => navigate("/")}>
-          Home
+        <button type="button" className="text-btn" onClick={() => navigate("/imaging")}>
+          Imaging
         </button>
         <strong>Random drill</strong>
         <span className="counter">Q{round + 1}</span>
@@ -88,12 +89,28 @@ export function DrillPage({ section, stats, onStats, onSection }: Props) {
               className={section === item.id ? "chip chip-on" : "chip"}
               onClick={() => {
                 onSection(item.id);
-                navigate(`/drill?section=${item.id}`);
+                navigate(`/drill?section=${item.id}&exam=${examOnly ? "1" : "0"}`);
               }}
             >
               {item.title}
             </button>
           ))}
+        </div>
+        <div className="filter-row">
+          <button
+            type="button"
+            className={examOnly ? "chip chip-on" : "chip"}
+            onClick={() => navigate(`/drill?section=${section}&exam=1`)}
+          >
+            Exam only (22)
+          </button>
+          <button
+            type="button"
+            className={!examOnly ? "chip chip-on" : "chip"}
+            onClick={() => navigate(`/drill?section=${section}&exam=0`)}
+          >
+            All 27
+          </button>
         </div>
         <label className="toggle">
           <input
