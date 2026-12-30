@@ -67,8 +67,8 @@ export function HomePage({ stats }: Props) {
               Shoulder, hip, knee and foot/ankle models. Use the palpation cards for landmarks, then
               rehearse structure–function and pathology on the same bones.
             </p>
-            <button type="button" onClick={() => navigate("/flashcards?category=anatomy")}>
-              Open landmark cards
+            <button type="button" onClick={() => navigate("/muscles")}>
+              Open muscle origins
             </button>
           </article>
         </div>
@@ -82,6 +82,18 @@ export function HomePage({ stats }: Props) {
           ))}
         </div>
         <div className="mode-strip">
+          <button type="button" className="mode" onClick={() => navigate("/muscles")}>
+            <h3>Muscle origins</h3>
+            <p>Booklet flashcards, reverse recall, matching and mini quizzes.</p>
+          </button>
+          <button type="button" className="mode" onClick={() => navigate("/marking")}>
+            <h3>Heart and lungs</h3>
+            <p>Surface marking order, landmarks, distances and a chest schematic.</p>
+          </button>
+          <button type="button" className="mode" onClick={() => navigate("/nerves")}>
+            <h3>Nerve courses</h3>
+            <p>Roots, course order, landmarks and the palpation station question.</p>
+          </button>
           <button type="button" className="mode" onClick={() => navigate("/flashcards")}>
             <h3>Flashcards</h3>
             <p>Goniometry, muscle length, ligaments, palpation and clinical measures.</p>

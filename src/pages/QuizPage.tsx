@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
-import { QUIZ_TOPICS, questionsForTopic } from "../data/quizData";
+import { QUIZ_TOPICS, quizQuestions, questionsForTopic } from "../data/quizData";
+import { questionsForRevision } from "../data/revisionQuiz";
 import { navigate } from "../lib/router";
 
 interface Props {
@@ -7,7 +8,13 @@ interface Props {
 }
 
 export function QuizPage({ topic }: Props) {
-  const questions = useMemo(() => questionsForTopic(topic), [topic]);
+  const questions = useMemo(() => {
+    if (topic === "muscles" || topic === "surface-marking" || topic === "nerves" || topic === "assessment-skills") {
+      return questionsForRevision(topic);
+    }
+    if (!topic || topic === "all") return quizQuestions;
+    return questionsForTopic(topic);
+  }, [topic]);
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<number[]>([]);
   const [checked, setChecked] = useState(false);
