@@ -393,6 +393,10 @@ export const QUIZ_TOPICS = [
   { id: "oa-ra", title: "OA vs RA" },
   { id: "cardiac", title: "Post cardiac surgery" },
   { id: "clinical", title: "Clinical measures" },
+  { id: "muscles", title: "Muscle origins" },
+  { id: "surface-marking", title: "Surface marking" },
+  { id: "nerves", title: "Nerve courses" },
+  { id: "assessment-skills", title: "Auscultation and breathing" },
 ];
 
 export function questionsForTopic(topic: string | null): QuizQuestion[] {
