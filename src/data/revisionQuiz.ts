@@ -19,8 +19,18 @@ function unique(values: string[]): string[] {
 }
 
 function pickDistractors(correct: string, pool: string[], count: number, seed: number): string[] {
-  const options = unique(pool.filter((item) => item !== correct));
+  const options = unique(pool.filter((item) => item !== correct && !isParentNerveDistractor(correct, item)));
   return shuffle(options, seed).slice(0, count);
+}
+
+function isParentNerveDistractor(correct: string, option: string): boolean {
+  const answer = correct.toLowerCase();
+  const choice = option.toLowerCase();
+  if (answer.includes("posterior interosseous") && choice === "radial nerve") return true;
+  if (answer.includes("anterior interosseous") && (choice === "median nerve" || choice === "median and ulnar nerves")) {
+    return true;
+  }
+  return false;
 }
 
 function muscleQuestion(

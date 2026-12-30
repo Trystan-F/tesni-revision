@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { ZoomableFigure } from "../components/FigureMagnify";
 import { skillById } from "../data/skills";
 import { skillQuestions } from "../data/revisionQuiz";
 import { assetUrl } from "../lib/assets";
@@ -39,10 +40,12 @@ export function SkillsPage({ skillId, mode }: { skillId: string; mode: string })
 
       <div className="figure-grid">
         {skill.images.map((image) => (
-          <figure key={image.src} className="figure-card">
-            <img src={assetUrl(image.src)} alt={image.alt} />
-            <figcaption>{image.caption}</figcaption>
-          </figure>
+          <ZoomableFigure
+            key={image.src}
+            src={assetUrl(image.src)}
+            alt={image.alt}
+            caption={image.caption}
+          />
         ))}
       </div>
 

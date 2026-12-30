@@ -202,7 +202,12 @@ function MuscleRecall({ region }: { region: string }) {
   const active = current;
 
   const answer = reverse || field === "name" ? active.name : muscleFieldValue(active, field);
-  const aliases = reverse || field === "name" ? active.aliases : [];
+  const aliases =
+    reverse || field === "name"
+      ? active.aliases
+      : field === "innervation"
+        ? innervationAliases(active.innervation)
+        : [];
   const prompt = reverse
     ? `Name the muscle. ${field === "name" ? "Origin" : field}: ${muscleFieldValue(active, field === "name" ? "origin" : field)}`
     : `${field === "name" ? "Name" : field} of ${active.name}`;
@@ -528,6 +533,22 @@ function Empty({ region }: { region: string }) {
       </button>
     </main>
   );
+}
+
+function innervationAliases(value: string): string[] {
+  if (value === "Posterior interosseous nerve") {
+    return ["PIN", "posterior interosseous", "posterior interosseous nerve (PIN)"];
+  }
+  if (value === "Anterior interosseous nerve") {
+    return ["AIN", "anterior interosseous", "anterior interosseous nerve (AIN)"];
+  }
+  if (value.startsWith("Anterior interosseous nerve (lateral half)")) {
+    return ["AIN and ulnar nerve", "anterior interosseous and ulnar", "AIN lateral half and ulnar medial part"];
+  }
+  if (value.startsWith("Musculocutaneous nerve, with radial")) {
+    return ["musculocutaneous nerve", "musculocutaneous and radial", "musculocutaneous with radial to lateral brachialis"];
+  }
+  return [];
 }
 
 function shuffle<T>(items: T[]): T[] {

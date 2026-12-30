@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import { ChestDiagram } from "../components/ChestDiagram";
+import { ZoomableFigure } from "../components/FigureMagnify";
 import { MARKING_TRACKS, markingPoints, pointsForGroup, trackById, type MarkingGroup } from "../data/marking";
 import { markingQuestions } from "../data/revisionQuiz";
 import { assetUrl } from "../lib/assets";
@@ -53,10 +54,12 @@ function MarkingHub() {
         <h2>Source figures</h2>
         <div className="figure-grid">
           {FIGURES.map((figure) => (
-            <figure key={figure.src} className="figure-card">
-              <img src={assetUrl(figure.src)} alt={figure.alt} />
-              <figcaption>{figure.caption}</figcaption>
-            </figure>
+            <ZoomableFigure
+              key={figure.src}
+              src={assetUrl(figure.src)}
+              alt={figure.alt}
+              caption={figure.caption}
+            />
           ))}
         </div>
       </section>
@@ -221,6 +224,7 @@ function MarkingDiagram({ group }: { group: string }) {
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
   const [feedback, setFeedback] = useState<string | null>(null);
+  const [showOutlines, setShowOutlines] = useState(false);
   const target = points[index % Math.max(points.length, 1)];
   const viewPoints = points.filter((point) => point.view === view);
 
@@ -242,10 +246,26 @@ function MarkingDiagram({ group }: { group: string }) {
       <PracticeHeader title="Chest schematic" back="/marking" />
       <GroupFilter group={group || "all"} path="/marking?mode=diagram" />
       <div className="filter-row">
-        <button type="button" className={view === "anterior" ? "chip chip-on" : "chip"} onClick={() => setView("anterior")}>
+        <button
+          type="button"
+          className={view === "anterior" ? "chip chip-on" : "chip"}
+          onClick={() => {
+            setView("anterior");
+            setPicked(null);
+            setFeedback(null);
+          }}
+        >
           Anterior
         </button>
-        <button type="button" className={view === "posterior" ? "chip chip-on" : "chip"} onClick={() => setView("posterior")}>
+        <button
+          type="button"
+          className={view === "posterior" ? "chip chip-on" : "chip"}
+          onClick={() => {
+            setView("posterior");
+            setPicked(null);
+            setFeedback(null);
+          }}
+        >
           Posterior
         </button>
         <button type="button" className={mode === "identify" ? "chip chip-on" : "chip"} onClick={() => setMode("identify")}>
@@ -253,6 +273,9 @@ function MarkingDiagram({ group }: { group: string }) {
         </button>
         <button type="button" className={mode === "place" ? "chip chip-on" : "chip"} onClick={() => setMode("place")}>
           Place the named point
+        </button>
+        <button type="button" className={showOutlines ? "chip chip-on" : "chip"} onClick={() => setShowOutlines((value) => !value)}>
+          {showOutlines ? "Hide outlines" : "Show outlines"}
         </button>
       </div>
       {mode === "place" && target && (
@@ -262,7 +285,15 @@ function MarkingDiagram({ group }: { group: string }) {
         </p>
       )}
       {feedback && <p className="station-banner">{feedback}</p>}
-      <ChestDiagram view={view} points={viewPoints} activeId={picked} onPick={choose} />
+      {!viewPoints.length && <p className="muted">No {group.replace("-", " ")} points on the {view} view.</p>}
+      <ChestDiagram
+        view={view}
+        group={(group as MarkingGroup) || "all"}
+        points={viewPoints}
+        activeId={picked}
+        showOutlines={showOutlines}
+        onPick={choose}
+      />
       {mode === "place" && (
         <button
           type="button"

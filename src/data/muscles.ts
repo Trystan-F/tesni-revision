@@ -14,6 +14,8 @@ export type MuscleRegionId =
   | "thoracic"
   | "abdominal";
 
+import { forearmInnervation } from "./sourceChoices";
+
 export type MuscleField = "origin" | "insertion" | "action" | "innervation";
 
 export interface Muscle {
@@ -203,7 +205,8 @@ export const muscles: Muscle[] = [
     "Anterior humerus",
     "Coronoid process of ulna",
     "Flexes elbow",
-    "Musculocutaneous nerve",
+    "Musculocutaneous nerve, with radial nerve to the lateral part",
+    [],
   ),
   muscle(
     "brachiorad",
@@ -269,9 +272,8 @@ export const muscles: Muscle[] = [
     "Lateral epicondyle of the humerus",
     "Base of the 3rd metacarpal (dorsal side)",
     "Extends, radial deviation",
-    "Radial nerve",
+    forearmInnervation("ecrb"),
     ["ECRB"],
-    "The booklet lists radial nerve. The anatomy workbook attributes ECRB to the posterior interosseous nerve.",
   ),
   muscle(
     "ecu",
@@ -280,7 +282,7 @@ export const muscles: Muscle[] = [
     "Lateral epicondyle of humerus",
     "Base of 5th metacarpal",
     "Extends and ulnar deviation",
-    "Radial nerve",
+    forearmInnervation("ecu"),
     ["ECU"],
   ),
   muscle(
@@ -300,7 +302,7 @@ export const muscles: Muscle[] = [
     "Ulna, interosseous membrane",
     "Distal phalanges of digits 2–5",
     "Flexes fingers at DIP joints",
-    "Median and ulnar nerves",
+    forearmInnervation("fdp"),
     ["FDP"],
   ),
   muscle(
@@ -310,9 +312,8 @@ export const muscles: Muscle[] = [
     "Anterior surface of radius, interosseous membrane",
     "Base of distal phalanx of the thumb",
     "Flexes the thumb at IP joint",
-    "Median nerve",
+    forearmInnervation("fpl"),
     ["FPL"],
-    "The booklet lists median nerve. The anatomy workbook attributes FPL to the anterior interosseous nerve.",
   ),
   muscle(
     "ed",
@@ -321,7 +322,7 @@ export const muscles: Muscle[] = [
     "Lateral epicondyle of humerus",
     "Distal phalanges of digits 2–5",
     "Extends fingers",
-    "Radial nerve",
+    forearmInnervation("ed"),
     ["ED", "extensor digitorum communis"],
   ),
   muscle(
@@ -331,7 +332,7 @@ export const muscles: Muscle[] = [
     "Posterior ulna, interosseous membrane",
     "Extensor expansion of 2nd digit (index)",
     "Extends index finger",
-    "Radial nerve",
+    forearmInnervation("ei"),
     ["EI"],
   ),
   muscle(
@@ -341,7 +342,7 @@ export const muscles: Muscle[] = [
     "Lateral epicondyle of humerus",
     "Extensor expansion of 5th digit (little finger)",
     "Extends little finger",
-    "Radial nerve",
+    forearmInnervation("edm"),
     ["EDM"],
   ),
   muscle(
@@ -351,7 +352,7 @@ export const muscles: Muscle[] = [
     "Posterior ulna, interosseous membrane",
     "Base of distal phalanx of thumb",
     "Extends thumb at all joints",
-    "Radial nerve",
+    forearmInnervation("epl"),
     ["EPL"],
   ),
   muscle(
@@ -361,7 +362,7 @@ export const muscles: Muscle[] = [
     "Posterior radius, interosseous membrane",
     "Base of proximal phalanx of thumb",
     "Extends thumb at MCP joint",
-    "Radial nerve",
+    forearmInnervation("epb"),
     ["EPB"],
   ),
   muscle(
@@ -371,7 +372,7 @@ export const muscles: Muscle[] = [
     "Posterior ulna, radius, interosseous membrane",
     "Base of 1st metacarpal (thumb)",
     "Abducts, extends thumb at CMC joint",
-    "Radial nerve",
+    forearmInnervation("apl"),
     ["APL"],
   ),
   muscle(

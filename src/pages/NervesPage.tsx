@@ -34,8 +34,8 @@ function NerveHub({ region }: { region: string }) {
         <p className="eyebrow">Practical 1 · Nerves</p>
         <h1>Roots, course and supply</h1>
         <p className="lede">
-          Station question: “Please state the nerve roots of the xxx nerve, outline the nerve course.” Lower-limb facts
-          follow the dedicated nerve sheet. Upper-limb nerves come from the anatomy workbook.
+          Station question: “Please state the nerve roots of the xxx nerve, outline the nerve course.” Roots, courses
+          and supply follow the nerve sheet, which covers both the lower limb and the upper limb.
         </p>
       </header>
       <RegionFilter region={region} />
